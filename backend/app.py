@@ -1,0 +1,25 @@
+# backend/app.py
+from flask import Flask, request, jsonify
+from logic.calculos import calcular_comparativo
+import os
+
+app = Flask(__name__)
+
+@app.route("/renderizar", methods=["POST"])
+def renderizar():
+    try:
+        dados = request.get_json()
+        resultado = calcular_comparativo(
+            dados.get("ativo_atual"),
+            dados.get("ativo_novo"),
+            dados.get("pu_atual"),
+            dados.get("pu_novo"),
+            dados.get("taxa_operacao")
+        )
+        return jsonify(resultado)
+    except Exception as e:
+        return jsonify({"erro": str(e)}), 500
+
+if __name__ == "__main__":
+    app.run(debug=False, host="0.0.0.0", port=int(os.environ.get("PORT", 5000)))
+    

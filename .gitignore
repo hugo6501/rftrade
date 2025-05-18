@@ -1,0 +1,26 @@
+# Arquivos temporários Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Logs e cache
+*.log
+*.sqlite3
+
+# Ambientes virtuais
+.venv/
+venv/
+.env
+
+# Arquivos de download
+*.txt
+*.csv
+*.zip
+
+# Dados gerados
+backend/datasets/
+backend/eventos/
+
+# Navegador Selenium
+anbima_cris_cras_debug.html
+*.html

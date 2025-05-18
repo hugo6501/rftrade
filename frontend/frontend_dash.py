@@ -1,0 +1,88 @@
+# frontend_dash.py (Interface Dash separada)
+import os
+import pandas as pd
+from datetime import datetime
+import dash
+from dash import dcc, html, dash_table
+from dash.dependencies import Input, Output, State
+import plotly.graph_objs as go
+import requests
+
+# === Inicializa o app Dash ===
+app = dash.Dash(__name__)
+app.title = "Comparador de Renda Fixa"
+
+# === Layout Inicial ===
+app.layout = html.Div([
+    html.H1("Comparador de Renda Fixa", style={"textAlign": "center"}),
+
+    html.Div([
+        html.Label("Código do Ativo Atual:"),
+        dcc.Input(id="ativo-atual", type="text", placeholder="Ex: DBT123456"),
+
+        html.Label("PU de Venda:"),
+        dcc.Input(id="pu-atual", type="number", step=0.01, placeholder="PU de Venda"),
+
+        html.Label("Código do Novo Ativo:"),
+        dcc.Input(id="novo-ativo", type="text", placeholder="Ex: CRA987654"),
+
+        html.Label("PU de Compra:"),
+        dcc.Input(id="pu-novo", type="number", step=0.01, placeholder="PU de Compra"),
+
+        html.Label("Taxa da Operação (%):"),
+        dcc.Input(id="taxa-operacao", type="number", step=0.01, placeholder="Taxa %"),
+
+        html.Button("Comparar", id="btn-comparar", n_clicks=0, style={"marginTop": "15px"})
+    ], style={"width": "40%", "margin": "auto"}),
+
+    html.Div(id="tabela-comparativa", style={"padding": "30px"}),
+    html.Div([
+        dcc.Graph(id="grafico-evolucao"),
+        dcc.Graph(id="grafico-diferenca")
+    ], style={"padding": "30px"})
+])
+
+# === Callback ===
+@app.callback(
+    [Output("tabela-comparativa", "children"),
+     Output("grafico-evolucao", "figure"),
+     Output("grafico-diferenca", "figure")],
+    Input("btn-comparar", "n_clicks"),
+    State("ativo-atual", "value"),
+    State("novo-ativo", "value"),
+    State("pu-atual", "value"),
+    State("pu-novo", "value"),
+    State("taxa-operacao", "value")
+)
+def comparar_ativos(n_clicks, ativo1, ativo2, pu_atual, pu_novo, taxa):
+    if n_clicks == 0 or not ativo1 or not ativo2:
+        return "", go.Figure(), go.Figure()
+
+    try:
+        response = requests.post("https://backend-render-url.onrender.com/renderizar", json={
+            "ativo_atual": ativo1,
+            "ativo_novo": ativo2,
+            "pu_atual": pu_atual,
+            "pu_novo": pu_novo,
+            "taxa_operacao": taxa
+        })
+        resultado = response.json()
+
+        tabela = dash_table.DataTable(
+            columns=[{"name": i, "id": i} for i in resultado["tabela"]["columns"]],
+            data=resultado["tabela"]["data"],
+            style_table={"overflowX": "auto"},
+            style_cell={"textAlign": "left", "whiteSpace": "normal", "height": "auto"},
+            style_header={"fontWeight": "bold"}
+        )
+
+        fig1 = go.Figure(resultado["grafico_evolucao"])
+        fig2 = go.Figure(resultado["grafico_diferenca"])
+
+        return tabela, fig1, fig2
+
+    except Exception as e:
+        return html.Div(f"Erro ao buscar dados: {e}"), go.Figure(), go.Figure()
+
+if __name__ == '__main__':
+    app.run_server(debug=True, host="0.0.0.0", port=int(os.environ.get("PORT", 8050)))
