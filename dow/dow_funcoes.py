@@ -59,7 +59,6 @@ def baixar_debentures_csv():
         print(f"[ERRO] Debêntures: {e}")
         return None
 
-
 def baixar_cris_cras_csv(data_util):
     nome_final = f"cris_cras_{data_util}.csv"
     caminho_final = os.path.join(DOWNLOAD_DIR, nome_final)
@@ -68,11 +67,11 @@ def baixar_cris_cras_csv(data_util):
         return caminho_final
 
     options = Options()
-    options.add_argument("--no-sandbox")
-    options.add_argument("--disable-dev-shm-usage")
     options.add_argument("--headless")
     options.add_argument("--disable-gpu")
-    options.add_argument("--user-data-dir=/tmp/chrome-user-data")  # Evita conflitos no Render
+    options.add_argument("--no-sandbox")
+    options.add_argument("--disable-dev-shm-usage")
+    options.add_argument("--user-data-dir=/tmp/chrome-user-data")
     options.add_argument("user-agent=Mozilla/5.0")
     options.add_experimental_option("prefs", {
         "download.prompt_for_download": False,
@@ -83,7 +82,8 @@ def baixar_cris_cras_csv(data_util):
 
     try:
         driver = webdriver.Chrome(options=options)
-        driver.get("https://data.anbima.com.br/busca/certificado-de-recebiveis?view=precos")
+        url = "https://data.anbima.com.br/busca/certificado-de-recebiveis?view=precos"
+        driver.get(url)
 
         WebDriverWait(driver, 300).until(
             lambda d: any("csv" in a.text.lower() for a in d.find_elements(By.CSS_SELECTOR, "a.anbima-ui-toolbar__link"))
@@ -91,23 +91,42 @@ def baixar_cris_cras_csv(data_util):
 
         botoes = driver.find_elements(By.CSS_SELECTOR, "a.anbima-ui-toolbar__link")
         botao_csv = next((b for b in botoes if "csv" in b.text.lower()), None)
+
+        if not botao_csv:
+            raise Exception("Botão CSV não encontrado mesmo após timeout.")
+
         driver.execute_script("arguments[0].click();", botao_csv)
+        print("[INFO] Clique no botão CSV executado.")
+
         time.sleep(15)
 
         arquivos_csv = glob.glob(os.path.join(DOWNLOAD_DIR, "*.csv"))
         arquivos_possiveis = [f for f in arquivos_csv if 'cra' in f.lower() or 'cri' in f.lower()]
+
         if arquivos_possiveis:
             arquivo_recente = max(arquivos_possiveis, key=os.path.getmtime)
             os.rename(arquivo_recente, caminho_final)
+            print("[✓] CRIs/CRAs baixados com sucesso.")
             return caminho_final
         else:
-            raise Exception("Nenhum arquivo CSV identificado.")
+            raise Exception("Nenhum arquivo CSV de CRIs/CRAs encontrado após clique no botão.")
 
     except Exception as e:
-        print(f"[ERRO] CRIs/CRAs: {e}")
-        return None
+        print(f"[ERRO] Erro ao baixar CRIs/CRAs: {e}")
+        print("[WARNING] Aplicando fallback: tentando carregar versão mais recente de CRIs/CRAs já salva...")
+        arquivos_antigos = sorted(glob.glob(os.path.join(DOWNLOAD_DIR, "cris_cras_*.csv")), key=os.path.getmtime, reverse=True)
+        if arquivos_antigos:
+            print(f"[INFO] Fallback bem-sucedido: usando arquivo existente {os.path.basename(arquivos_antigos[0])}")
+            return arquivos_antigos[0]
+        else:
+            print("[ERROR] Nenhum arquivo antigo de CRIs/CRAs disponível no diretório datasets.")
+            return None
+
     finally:
-        driver.quit()
+        try:
+            driver.quit()
+        except:
+            pass
 
 def baixar_curva_zero_csv(data_util):
     nome_csv = f"curva_zero_{data_util}.csv"
