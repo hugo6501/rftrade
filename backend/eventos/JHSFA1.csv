@@ -1,0 +1,30 @@
+Data do evento,Data de liquidação,Evento,Percentual / Taxa,Valor pago,Status
+22/04/2022,22/04/2022,Pagamento de juros,"2,7500 %","R$ 24,057884",Liquidado
+21/07/2022,21/07/2022,Pagamento de juros,"2,7500 %","R$ 37,344580",Liquidado
+21/10/2022,21/10/2022,Pagamento de juros,"2,7500 %","R$ 39,989766",Liquidado
+23/01/2023,23/01/2023,Pagamento de juros,"2,7500 %","R$ 40,171795",Liquidado
+24/04/2023,24/04/2023,Pagamento de juros,"2,7500 %","R$ 38,253185",Liquidado
+21/07/2023,21/07/2023,Pagamento de juros,"2,7500 %","R$ 38,892332",Liquidado
+23/10/2023,23/10/2023,Pagamento de juros,"2,7500 %","R$ 38,787651",Liquidado
+22/01/2024,22/01/2024,Pagamento de juros,"2,7500 %","R$ 34,606727",Liquidado
+22/04/2024,22/04/2024,Pagamento de juros,"2,7500 %","R$ 32,981581",Liquidado
+22/07/2024,22/07/2024,Pagamento de juros,"2,7500 %","R$ 32,130517",Liquidado
+21/10/2024,21/10/2024,Pagamento de juros,"2,7500 %","R$ 33,256477",Liquidado
+21/01/2025,21/01/2025,Amortizacao,"11,1111 %",-,Previsto
+21/01/2025,21/01/2025,Pagamento de juros,"2,7500 %",-,Previsto
+21/04/2025,22/04/2025,Amortizacao,"12,5000 %",-,Previsto
+21/04/2025,22/04/2025,Pagamento de juros,"2,7500 %",-,Previsto
+21/07/2025,21/07/2025,Amortizacao,"14,2857 %",-,Previsto
+21/07/2025,21/07/2025,Pagamento de juros,"2,7500 %",-,Previsto
+21/10/2025,21/10/2025,Amortizacao,"16,6667 %",-,Previsto
+21/10/2025,21/10/2025,Pagamento de juros,"2,7500 %",-,Previsto
+21/01/2026,21/01/2026,Amortizacao,"20,0000 %",-,Previsto
+21/01/2026,21/01/2026,Pagamento de juros,"2,7500 %",-,Previsto
+21/04/2026,22/04/2026,Amortizacao,"25,0000 %",-,Previsto
+21/04/2026,22/04/2026,Pagamento de juros,"2,7500 %",-,Previsto
+21/07/2026,21/07/2026,Amortizacao,"33,3333 %",-,Previsto
+21/07/2026,21/07/2026,Pagamento de juros,"2,7500 %",-,Previsto
+21/10/2026,21/10/2026,Amortizacao,"50,0000 %",-,Previsto
+21/10/2026,21/10/2026,Pagamento de juros,"2,7500 %",-,Previsto
+21/01/2027,21/01/2027,Vencimento (resgate),"100,0000 %",-,Previsto
+21/01/2027,21/01/2027,Pagamento de juros,"2,7500 %",-,Previsto

@@ -1,0 +1,18 @@
+Data do evento,Data de liquidação,Evento,Percentual / Taxa,Valor pago,Status
+19/02/2025,19/02/2025,Pagamento de juros,"97,5000 %","R$ 43,740000",Liquidado
+19/08/2025,19/08/2025,Pagamento de juros,"97,5000 %",-,Previsto
+20/02/2026,20/02/2026,Pagamento de juros,"97,5000 %",-,Previsto
+19/08/2026,19/08/2026,Amortizacao,"14,2857 %",-,Previsto
+19/08/2026,19/08/2026,Pagamento de juros,"97,5000 %",-,Previsto
+17/02/2027,17/02/2027,Amortizacao,"16,6667 %",-,Previsto
+17/02/2027,17/02/2027,Pagamento de juros,"97,5000 %",-,Previsto
+18/08/2027,18/08/2027,Amortizacao,"20,0000 %",-,Previsto
+18/08/2027,18/08/2027,Pagamento de juros,"97,5000 %",-,Previsto
+17/02/2028,17/02/2028,Amortizacao,"25,0000 %",-,Previsto
+17/02/2028,17/02/2028,Pagamento de juros,"97,5000 %",-,Previsto
+17/08/2028,17/08/2028,Amortizacao,"33,3333 %",-,Previsto
+17/08/2028,17/08/2028,Pagamento de juros,"97,5000 %",-,Previsto
+17/02/2029,19/02/2029,Amortizacao,"50,0000 %",-,Previsto
+17/02/2029,19/02/2029,Pagamento de juros,"97,5000 %",-,Previsto
+17/08/2029,17/08/2029,Vencimento (resgate),"100,0000 %",-,Previsto
+17/08/2029,17/08/2029,Pagamento de juros,"97,5000 %",-,Previsto

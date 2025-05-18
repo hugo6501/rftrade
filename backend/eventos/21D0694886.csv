@@ -1,0 +1,18 @@
+Data do evento,Data de liquidação,Evento,Percentual / Taxa,Valor pago,Status
+15/10/2021,15/10/2021,Pagamento de juros,"5,3621 %","R$ 26,579772",Liquidado
+18/04/2022,18/04/2022,Pagamento de juros,"5,3621 %","R$ 29,424263",Liquidado
+17/10/2022,17/10/2022,Pagamento de juros,"5,3621 %","R$ 29,677744",Liquidado
+17/04/2023,17/04/2023,Pagamento de juros,"5,3621 %","R$ 30,545152",Liquidado
+16/10/2023,16/10/2023,Pagamento de juros,"5,3621 %","R$ 30,965642",Liquidado
+15/04/2024,15/04/2024,Pagamento de juros,"5,3621 %","R$ 31,229826",Liquidado
+15/10/2024,15/10/2024,Pagamento de juros,"5,3621 %","R$ 33,384448",Liquidado
+15/04/2025,15/04/2025,Pagamento de juros,"5,3621 %","R$ 33,211624",Liquidado
+15/10/2025,15/10/2025,Pagamento de juros,"5,3621 %",-,Previsto
+15/04/2026,15/04/2026,Amortizacao,"33,3333 %",-,Previsto
+15/04/2026,15/04/2026,Pagamento de juros,"5,3621 %",-,Previsto
+15/10/2026,15/10/2026,Pagamento de juros,"5,3621 %",-,Previsto
+15/04/2027,15/04/2027,Amortizacao,"50,0000 %",-,Previsto
+15/04/2027,15/04/2027,Pagamento de juros,"5,3621 %",-,Previsto
+15/10/2027,15/10/2027,Pagamento de juros,"5,3621 %",-,Previsto
+17/04/2028,17/04/2028,Vencimento (resgate),"100,0000 %",-,Previsto
+17/04/2028,17/04/2028,Pagamento de juros,"5,3621 %",-,Previsto

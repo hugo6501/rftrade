@@ -1,0 +1,31 @@
+Data do evento,Data de liquidação,Evento,Percentual / Taxa,Valor pago,Status
+15/05/2020,15/05/2020,Pagamento de juros,"4,0800 %","R$ 8,923296",Liquidado
+16/11/2020,16/11/2020,Pagamento de juros,"4,0800 %","R$ 20,756756",Liquidado
+17/05/2021,17/05/2021,Pagamento de juros,"4,0800 %","R$ 21,208673",Liquidado
+16/11/2021,16/11/2021,Pagamento de juros,"4,0800 %","R$ 22,789350",Liquidado
+16/05/2022,16/05/2022,Pagamento de juros,"4,0800 %","R$ 23,975324",Liquidado
+17/06/2022,17/06/2022,Premio,"0,0000%","R$ 6,035543",Liquidado
+16/11/2022,16/11/2022,Pagamento de juros,"4,0800 %","R$ 24,458421",Liquidado
+15/05/2023,15/05/2023,Pagamento de juros,"4,0800 %","R$ 24,575069",Liquidado
+16/11/2023,16/11/2023,Pagamento de juros,"4,0800 %","R$ 25,841041",Liquidado
+26/04/2024,26/04/2024,Premio,"0,0000%","R$ 6,548782",Liquidado
+15/05/2024,15/05/2024,Pagamento de juros,"4,0800 %","R$ 25,481390",Liquidado
+18/11/2024,18/11/2024,Pagamento de juros,"4,0800 %","R$ 27,711671",Liquidado
+15/05/2025,15/05/2025,Pagamento de juros,"4,0800 %",-,Previsto
+15/11/2025,17/11/2025,Pagamento de juros,"4,0800 %",-,Previsto
+15/05/2026,15/05/2026,Amortizacao,"12,5000 %",-,Previsto
+15/05/2026,15/05/2026,Pagamento de juros,"4,0800 %",-,Previsto
+15/11/2026,16/11/2026,Amortizacao,"14,2857 %",-,Previsto
+15/11/2026,16/11/2026,Pagamento de juros,"4,0800 %",-,Previsto
+15/05/2027,17/05/2027,Amortizacao,"16,6667 %",-,Previsto
+15/05/2027,17/05/2027,Pagamento de juros,"4,0800 %",-,Previsto
+15/11/2027,16/11/2027,Amortizacao,"20,0000 %",-,Previsto
+15/11/2027,16/11/2027,Pagamento de juros,"4,0800 %",-,Previsto
+15/05/2028,15/05/2028,Amortizacao,"25,0000 %",-,Previsto
+15/05/2028,15/05/2028,Pagamento de juros,"4,0800 %",-,Previsto
+15/11/2028,16/11/2028,Amortizacao,"33,3333 %",-,Previsto
+15/11/2028,16/11/2028,Pagamento de juros,"4,0800 %",-,Previsto
+15/05/2029,15/05/2029,Amortizacao,"50,0000 %",-,Previsto
+15/05/2029,15/05/2029,Pagamento de juros,"4,0800 %",-,Previsto
+15/11/2029,16/11/2029,Vencimento (resgate),"100,0000 %",-,Previsto
+15/11/2029,16/11/2029,Pagamento de juros,"4,0800 %",-,Previsto

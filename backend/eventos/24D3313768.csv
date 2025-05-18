@@ -1,0 +1,8 @@
+Data do evento,Data de liquidação,Evento,Percentual / Taxa,Valor pago,Status
+28/11/2024,28/11/2024,Pagamento de juros,"102,0000 %","R$ 51,530000",Liquidado
+28/05/2025,28/05/2025,Pagamento de juros,"102,0000 %",-,Previsto
+28/11/2025,28/11/2025,Pagamento de juros,"102,0000 %",-,Previsto
+28/05/2026,28/05/2026,Pagamento de juros,"102,0000 %",-,Previsto
+28/11/2026,30/11/2026,Pagamento de juros,"102,0000 %",-,Previsto
+31/05/2027,31/05/2027,Vencimento (resgate),"100,0000 %",-,Previsto
+31/05/2027,31/05/2027,Pagamento de juros,"102,0000 %",-,Previsto

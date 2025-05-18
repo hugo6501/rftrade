@@ -1,0 +1,38 @@
+Data do evento,Data de liquidação,Evento,Percentual / Taxa,Valor pago,Status
+17/05/2023,17/05/2023,Pagamento de juros,"1,5000 %","R$ 7,390000",Liquidado
+19/06/2023,19/06/2023,Pagamento de juros,"1,5000 %","R$ 12,540000",Liquidado
+19/07/2023,19/07/2023,Pagamento de juros,"1,5000 %","R$ 11,400000",Liquidado
+17/08/2023,17/08/2023,Pagamento de juros,"1,5000 %","R$ 12,990000",Liquidado
+19/09/2023,19/09/2023,Pagamento de juros,"1,5000 %","R$ 11,600000",Liquidado
+18/10/2023,18/10/2023,Pagamento de juros,"1,5000 %","R$ 10,790000",Liquidado
+21/11/2023,21/11/2023,Pagamento de juros,"1,5000 %","R$ 11,120000",Liquidado
+19/12/2023,19/12/2023,Pagamento de juros,"1,5000 %","R$ 10,850000",Liquidado
+17/01/2024,17/01/2024,Pagamento de juros,"1,5000 %","R$ 9,990000",Liquidado
+19/02/2024,19/02/2024,Pagamento de juros,"1,5000 %","R$ 10,350000",Liquidado
+19/03/2024,19/03/2024,Pagamento de juros,"1,5000 %","R$ 9,610000",Liquidado
+17/04/2024,17/04/2024,Pagamento de juros,"1,5000 %","R$ 9,820000",Liquidado
+17/05/2024,17/05/2024,Pagamento de juros,"1,5000 %","R$ 9,690000",Liquidado
+19/06/2024,19/06/2024,Pagamento de juros,"1,5000 %","R$ 9,070000",Liquidado
+17/07/2024,17/07/2024,Pagamento de juros,"1,5000 %","R$ 9,980000",Liquidado
+19/08/2024,19/08/2024,Pagamento de juros,"1,5000 %","R$ 10,440000",Liquidado
+18/09/2024,18/09/2024,Pagamento de juros,"1,5000 %","R$ 9,530000",Liquidado
+17/10/2024,17/10/2024,Pagamento de juros,"1,5000 %","R$ 10,140000",Liquidado
+21/11/2024,21/11/2024,Pagamento de juros,"1,5000 %","R$ 9,770000",Liquidado
+18/12/2024,18/12/2024,Pagamento de juros,"1,5000 %","R$ 9,610000",Liquidado
+17/01/2025,17/01/2025,Pagamento de juros,"1,5000 %","R$ 10,850000",Liquidado
+19/02/2025,19/02/2025,Pagamento de juros,"1,5000 %","R$ 12,280000",Liquidado
+19/03/2025,19/03/2025,Pagamento de juros,"1,5000 %","R$ 9,930000",Liquidado
+17/04/2025,17/04/2025,Pagamento de juros,"1,5000 %","R$ 12,200000",Liquidado
+17/05/2025,19/05/2025,Pagamento de juros,"1,5000 %",-,Previsto
+18/06/2025,18/06/2025,Pagamento de juros,"1,5000 %",-,Previsto
+17/07/2025,17/07/2025,Pagamento de juros,"1,5000 %",-,Previsto
+19/08/2025,19/08/2025,Pagamento de juros,"1,5000 %",-,Previsto
+17/09/2025,17/09/2025,Pagamento de juros,"1,5000 %",-,Previsto
+17/10/2025,17/10/2025,Pagamento de juros,"1,5000 %",-,Previsto
+19/11/2025,19/11/2025,Pagamento de juros,"1,5000 %",-,Previsto
+17/12/2025,17/12/2025,Pagamento de juros,"1,5000 %",-,Previsto
+17/01/2026,19/01/2026,Pagamento de juros,"1,5000 %",-,Previsto
+20/02/2026,20/02/2026,Pagamento de juros,"1,5000 %",-,Previsto
+18/03/2026,18/03/2026,Pagamento de juros,"1,5000 %",-,Previsto
+17/04/2026,17/04/2026,Vencimento (resgate),"100,0000 %",-,Previsto
+17/04/2026,17/04/2026,Pagamento de juros,"1,5000 %",-,Previsto

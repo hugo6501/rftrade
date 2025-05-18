@@ -1,0 +1,16 @@
+Data do evento,Data de liquidação,Evento,Percentual / Taxa,Valor pago,Status
+09/05/2023,09/05/2023,Pagamento de juros,"1,7000 %","R$ 59,756410",Liquidado
+09/11/2023,09/11/2023,Pagamento de juros,"1,7000 %","R$ 74,366758",Liquidado
+09/05/2024,09/05/2024,Pagamento de juros,"1,7000 %","R$ 62,553433",Liquidado
+11/11/2024,11/11/2024,Pagamento de juros,"1,7000 %","R$ 62,436141",Liquidado
+09/05/2025,09/05/2025,Pagamento de juros,"1,7000 %","R$ 67,562977",Aguardando PU
+09/11/2025,10/11/2025,Pagamento de juros,"1,7000 %",-,Previsto
+09/05/2026,11/05/2026,Pagamento de juros,"1,7000 %",-,Previsto
+09/11/2026,09/11/2026,Pagamento de juros,"1,7000 %",-,Previsto
+09/05/2027,10/05/2027,Pagamento de juros,"1,7000 %",-,Previsto
+09/11/2027,09/11/2027,Pagamento de juros,"1,7000 %",-,Previsto
+09/05/2028,09/05/2028,Pagamento de juros,"1,7000 %",-,Previsto
+09/11/2028,09/11/2028,Pagamento de juros,"1,7000 %",-,Previsto
+09/05/2029,09/05/2029,Pagamento de juros,"1,7000 %",-,Previsto
+09/11/2029,09/11/2029,Vencimento (resgate),"100,0000 %",-,Previsto
+09/11/2029,09/11/2029,Pagamento de juros,"1,7000 %",-,Previsto

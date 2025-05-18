@@ -1,0 +1,30 @@
+Data do evento,Data de liquidação,Evento,Percentual / Taxa,Valor pago,Status
+23/03/2022,23/03/2022,Pagamento de juros,"5,0000 %","R$ 330,700000",Liquidado
+22/06/2022,22/06/2022,Pagamento de juros,"5,0000 %","R$ 410,500000",Liquidado
+22/09/2022,22/09/2022,Pagamento de juros,"5,0000 %","R$ 460,390000",Liquidado
+22/12/2022,22/12/2022,Amortizacao,"11,1111 %","R$ 1.111,110000",Liquidado
+22/12/2022,22/12/2022,Pagamento de juros,"5,0000 %","R$ 444,430000",Liquidado
+22/03/2023,22/03/2023,Pagamento de juros,"5,0000 %","R$ 395,050000",Liquidado
+22/06/2023,22/06/2023,Amortizacao,"12,5000 %","R$ 1.111,110000",Liquidado
+22/06/2023,22/06/2023,Pagamento de juros,"5,0000 %","R$ 395,050000",Liquidado
+22/09/2023,22/09/2023,Pagamento de juros,"5,0000 %","R$ 357,940000",Liquidado
+22/12/2023,22/12/2023,Amortizacao,"14,2857 %","R$ 1.111,110000",Liquidado
+22/12/2023,22/12/2023,Pagamento de juros,"5,0000 %","R$ 323,010000",Liquidado
+22/03/2024,22/03/2024,Pagamento de juros,"5,0000 %","R$ 257,620000",Liquidado
+24/06/2024,24/06/2024,Amortizacao,"16,6667 %","R$ 1.111,110000",Liquidado
+24/06/2024,24/06/2024,Pagamento de juros,"5,0000 %","R$ 253,050000",Liquidado
+24/09/2024,24/09/2024,Pagamento de juros,"5,0000 %","R$ 219,210000",Liquidado
+24/12/2024,24/12/2024,Amortizacao,"19,9999 %","R$ 1.111,110000",Liquidado
+24/12/2024,24/12/2024,Pagamento de juros,"5,0000 %","R$ 216,430000",Liquidado
+24/03/2025,24/03/2025,Pagamento de juros,"5,0000 %","R$ 175,790000",Liquidado
+24/06/2025,24/06/2025,Amortizacao,"25,0000 %",-,Previsto
+24/06/2025,24/06/2025,Pagamento de juros,"5,0000 %",-,Previsto
+24/09/2025,24/09/2025,Pagamento de juros,"5,0000 %",-,Previsto
+24/12/2025,24/12/2025,Amortizacao,"33,3333 %",-,Previsto
+24/12/2025,24/12/2025,Pagamento de juros,"5,0000 %",-,Previsto
+24/03/2026,24/03/2026,Pagamento de juros,"5,0000 %",-,Previsto
+24/06/2026,24/06/2026,Amortizacao,"50,0000 %",-,Previsto
+24/06/2026,24/06/2026,Pagamento de juros,"5,0000 %",-,Previsto
+23/09/2026,23/09/2026,Pagamento de juros,"5,0000 %",-,Previsto
+23/12/2026,23/12/2026,Vencimento (resgate),"100,0000 %",-,Previsto
+23/12/2026,23/12/2026,Pagamento de juros,"5,0000 %",-,Previsto

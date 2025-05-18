@@ -1,0 +1,17 @@
+Data do evento,Data de liquidação,Evento,Percentual / Taxa,Valor pago,Status
+10/12/2019,10/12/2019,Pagamento de juros,"108,5000 %","R$ 269,586799",Liquidado
+10/06/2020,10/06/2020,Pagamento de juros,"108,5000 %","R$ 204,588200",Liquidado
+10/12/2020,10/12/2020,Pagamento de juros,"108,5000 %","R$ 109,305099",Liquidado
+10/06/2021,10/06/2021,Pagamento de juros,"108,5000 %","R$ 125,980200",Liquidado
+10/12/2021,10/12/2021,Pagamento de juros,"108,5000 %","R$ 300,727999",Liquidado
+10/06/2022,10/06/2022,Pagamento de juros,"108,5000 %","R$ 574,841800",Liquidado
+12/12/2022,12/12/2022,Pagamento de juros,"108,5000 %","R$ 710,241600",Liquidado
+12/06/2023,12/06/2023,Pagamento de juros,"108,5000 %","R$ 706,986199",Liquidado
+11/12/2023,11/12/2023,Pagamento de juros,"108,5000 %","R$ 684,766500",Liquidado
+10/06/2024,10/06/2024,Pagamento de juros,"108,5000 %","R$ 570,501900",Liquidado
+10/12/2024,10/12/2024,Pagamento de juros,"108,5000 %","R$ 574,976199",Liquidado
+10/06/2025,10/06/2025,Amortizacao,"50,0000 %",-,Previsto
+10/06/2025,10/06/2025,Pagamento de juros,"108,5000 %",-,Previsto
+10/12/2025,10/12/2025,Pagamento de juros,"108,5000 %",-,Previsto
+10/06/2026,10/06/2026,Vencimento (resgate),"50,0000 %",-,Previsto
+10/06/2026,10/06/2026,Pagamento de juros,"108,5000 %",-,Previsto

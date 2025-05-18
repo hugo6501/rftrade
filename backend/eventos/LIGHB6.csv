@@ -1,0 +1,34 @@
+Data do evento,Data de liquidação,Evento,Percentual / Taxa,Valor pago,Status
+15/10/2019,15/10/2019,Pagamento de juros,"1,2500 %","R$ 32,883679",Liquidado
+15/04/2020,15/04/2020,Pagamento de juros,"1,2500 %","R$ 28,131842",Liquidado
+15/10/2020,15/10/2020,Pagamento de juros,"1,2500 %","R$ 18,195889",Liquidado
+15/04/2021,15/04/2021,Pagamento de juros,"1,2500 %","R$ 16,054239",Liquidado
+15/10/2021,15/10/2021,Pagamento de juros,"1,2500 %","R$ 27,919585",Liquidado
+18/04/2022,18/04/2022,Pagamento de juros,"1,2500 %","R$ 52,173972",Liquidado
+17/10/2022,17/10/2022,Pagamento de juros,"1,2500 %","R$ 70,039093",Liquidado
+13/05/2025,13/05/2025,Pagamento de juros,"5,0000 %",-,Previsto
+13/11/2025,13/11/2025,Pagamento de juros,"5,0000 %",-,Previsto
+13/05/2026,13/05/2026,Pagamento de juros,"5,0000 %",-,Previsto
+13/11/2026,13/11/2026,Pagamento de juros,"5,0000 %",-,Previsto
+13/05/2027,13/05/2027,Pagamento de juros,"5,0000 %",-,Previsto
+13/11/2027,16/11/2027,Pagamento de juros,"5,0000 %",-,Previsto
+13/05/2028,15/05/2028,Amortizacao,"10,0000 %",-,Previsto
+13/05/2028,15/05/2028,Pagamento de juros,"5,0000 %",-,Previsto
+13/11/2028,13/11/2028,Amortizacao,"11,1100 %",-,Previsto
+13/11/2028,13/11/2028,Pagamento de juros,"5,0000 %",-,Previsto
+13/05/2029,14/05/2029,Amortizacao,"12,5000 %",-,Previsto
+13/05/2029,14/05/2029,Pagamento de juros,"5,0000 %",-,Previsto
+13/11/2029,13/11/2029,Amortizacao,"14,2857 %",-,Previsto
+13/11/2029,13/11/2029,Pagamento de juros,"5,0000 %",-,Previsto
+13/05/2030,13/05/2030,Amortizacao,"16,6667 %",-,Previsto
+13/05/2030,13/05/2030,Pagamento de juros,"5,0000 %",-,Previsto
+13/11/2030,13/11/2030,Amortizacao,"20,0000 %",-,Previsto
+13/11/2030,13/11/2030,Pagamento de juros,"5,0000 %",-,Previsto
+13/05/2031,13/05/2031,Amortizacao,"25,0000 %",-,Previsto
+13/05/2031,13/05/2031,Pagamento de juros,"5,0000 %",-,Previsto
+13/11/2031,13/11/2031,Amortizacao,"33,3333 %",-,Previsto
+13/11/2031,13/11/2031,Pagamento de juros,"5,0000 %",-,Previsto
+13/05/2032,13/05/2032,Amortizacao,"50,0000 %",-,Previsto
+13/05/2032,13/05/2032,Pagamento de juros,"5,0000 %",-,Previsto
+13/11/2032,16/11/2032,Vencimento (resgate),"100,0000 %",-,Previsto
+13/11/2032,16/11/2032,Pagamento de juros,"5,0000 %",-,Previsto

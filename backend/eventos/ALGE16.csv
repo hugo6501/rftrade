@@ -1,0 +1,56 @@
+Data do evento,Data de liquidação,Evento,Percentual / Taxa,Valor pago,Status
+15/05/2024,15/05/2024,Pagamento de juros,"6,1451 %","R$ 28,798517",Liquidado
+18/11/2024,18/11/2024,Amortizacao,"2,1400 %","R$ 22,400328",Liquidado
+18/11/2024,18/11/2024,Pagamento de juros,"6,1451 %","R$ 32,959097",Liquidado
+15/05/2025,15/05/2025,Amortizacao,"2,1868 %",-,Previsto
+15/05/2025,15/05/2025,Pagamento de juros,"6,1451 %",-,Previsto
+15/11/2025,17/11/2025,Amortizacao,"2,2357 %",-,Previsto
+15/11/2025,17/11/2025,Pagamento de juros,"6,1451 %",-,Previsto
+15/05/2026,15/05/2026,Amortizacao,"2,2868 %",-,Previsto
+15/05/2026,15/05/2026,Pagamento de juros,"6,1451 %",-,Previsto
+15/11/2026,16/11/2026,Amortizacao,"2,3403 %",-,Previsto
+15/11/2026,16/11/2026,Pagamento de juros,"6,1451 %",-,Previsto
+15/05/2027,17/05/2027,Amortizacao,"2,3964 %",-,Previsto
+15/05/2027,17/05/2027,Pagamento de juros,"6,1451 %",-,Previsto
+15/11/2027,16/11/2027,Amortizacao,"2,4553 %",-,Previsto
+15/11/2027,16/11/2027,Pagamento de juros,"6,1451 %",-,Previsto
+15/05/2028,15/05/2028,Amortizacao,"2,5171 %",-,Previsto
+15/05/2028,15/05/2028,Pagamento de juros,"6,1451 %",-,Previsto
+15/11/2028,16/11/2028,Amortizacao,"2,5820 %",-,Previsto
+15/11/2028,16/11/2028,Pagamento de juros,"6,1451 %",-,Previsto
+15/05/2029,15/05/2029,Amortizacao,"2,6505 %",-,Previsto
+15/05/2029,15/05/2029,Pagamento de juros,"6,1451 %",-,Previsto
+15/11/2029,16/11/2029,Amortizacao,"2,7226 %",-,Previsto
+15/11/2029,16/11/2029,Pagamento de juros,"6,1451 %",-,Previsto
+15/05/2030,15/05/2030,Amortizacao,"2,7988 %",-,Previsto
+15/05/2030,15/05/2030,Pagamento de juros,"6,1451 %",-,Previsto
+15/11/2030,18/11/2030,Amortizacao,"2,8794 %",-,Previsto
+15/11/2030,18/11/2030,Pagamento de juros,"6,1451 %",-,Previsto
+15/05/2031,15/05/2031,Amortizacao,"2,9648 %",-,Previsto
+15/05/2031,15/05/2031,Pagamento de juros,"6,1451 %",-,Previsto
+15/11/2031,17/11/2031,Amortizacao,"7,6813 %",-,Previsto
+15/11/2031,17/11/2031,Pagamento de juros,"6,1451 %",-,Previsto
+15/05/2032,17/05/2032,Amortizacao,"8,3204 %",-,Previsto
+15/05/2032,17/05/2032,Pagamento de juros,"6,1451 %",-,Previsto
+15/11/2032,16/11/2032,Amortizacao,"9,0756 %",-,Previsto
+15/11/2032,16/11/2032,Pagamento de juros,"6,1451 %",-,Previsto
+15/05/2033,16/05/2033,Amortizacao,"9,9814 %",-,Previsto
+15/05/2033,16/05/2033,Pagamento de juros,"6,1451 %",-,Previsto
+15/11/2033,16/11/2033,Amortizacao,"11,0882 %",-,Previsto
+15/11/2033,16/11/2033,Pagamento de juros,"6,1451 %",-,Previsto
+15/05/2034,15/05/2034,Amortizacao,"12,4710 %",-,Previsto
+15/05/2034,15/05/2034,Pagamento de juros,"6,1451 %",-,Previsto
+15/11/2034,16/11/2034,Amortizacao,"14,2479 %",-,Previsto
+15/11/2034,16/11/2034,Pagamento de juros,"6,1451 %",-,Previsto
+15/05/2035,15/05/2035,Amortizacao,"16,6152 %",-,Previsto
+15/05/2035,15/05/2035,Pagamento de juros,"6,1451 %",-,Previsto
+15/11/2035,16/11/2035,Amortizacao,"19,9259 %",-,Previsto
+15/11/2035,16/11/2035,Pagamento de juros,"6,1451 %",-,Previsto
+15/05/2036,15/05/2036,Amortizacao,"24,8844 %",-,Previsto
+15/05/2036,15/05/2036,Pagamento de juros,"6,1451 %",-,Previsto
+15/11/2036,17/11/2036,Amortizacao,"33,1281 %",-,Previsto
+15/11/2036,17/11/2036,Pagamento de juros,"6,1451 %",-,Previsto
+15/05/2037,15/05/2037,Amortizacao,"49,5396 %",-,Previsto
+15/05/2037,15/05/2037,Pagamento de juros,"6,1451 %",-,Previsto
+15/11/2037,16/11/2037,Vencimento (resgate),"100,0000 %",-,Previsto
+15/11/2037,16/11/2037,Pagamento de juros,"6,1451 %",-,Previsto

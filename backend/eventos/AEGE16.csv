@@ -1,0 +1,29 @@
+Data do evento,Data de liquidação,Evento,Percentual / Taxa,Valor pago,Status
+11/09/2024,11/09/2024,Pagamento de juros,"3,9000 %","R$ 69,023008",Liquidado
+14/02/2025,14/02/2025,Premio,"0,0000%","R$ 5,000000",Liquidado
+11/03/2025,11/03/2025,Pagamento de juros,"3,9000 %","R$ 75,188574",Liquidado
+11/09/2025,11/09/2025,Pagamento de juros,"3,9000 %",-,Previsto
+11/03/2026,11/03/2026,Pagamento de juros,"3,9000 %",-,Previsto
+11/09/2026,11/09/2026,Pagamento de juros,"3,9000 %",-,Previsto
+11/03/2027,11/03/2027,Pagamento de juros,"3,9000 %",-,Previsto
+11/09/2027,13/09/2027,Pagamento de juros,"3,9000 %",-,Previsto
+11/03/2028,13/03/2028,Amortizacao,"3,2000 %",-,Previsto
+11/03/2028,13/03/2028,Pagamento de juros,"3,9000 %",-,Previsto
+11/09/2028,11/09/2028,Pagamento de juros,"3,9000 %",-,Previsto
+11/03/2029,12/03/2029,Amortizacao,"4,0289 %",-,Previsto
+11/03/2029,12/03/2029,Pagamento de juros,"3,9000 %",-,Previsto
+11/09/2029,11/09/2029,Pagamento de juros,"3,9000 %",-,Previsto
+11/03/2030,11/03/2030,Amortizacao,"19,9139 %",-,Previsto
+11/03/2030,11/03/2030,Pagamento de juros,"3,9000 %",-,Previsto
+11/09/2030,11/09/2030,Pagamento de juros,"3,9000 %",-,Previsto
+11/03/2031,11/03/2031,Amortizacao,"25,0000 %",-,Previsto
+11/03/2031,11/03/2031,Pagamento de juros,"3,9000 %",-,Previsto
+11/09/2031,11/09/2031,Pagamento de juros,"3,9000 %",-,Previsto
+11/03/2032,11/03/2032,Amortizacao,"33,3333 %",-,Previsto
+11/03/2032,11/03/2032,Pagamento de juros,"3,9000 %",-,Previsto
+11/09/2032,13/09/2032,Pagamento de juros,"3,9000 %",-,Previsto
+11/03/2033,11/03/2033,Amortizacao,"50,0000 %",-,Previsto
+11/03/2033,11/03/2033,Pagamento de juros,"3,9000 %",-,Previsto
+11/09/2033,12/09/2033,Pagamento de juros,"3,9000 %",-,Previsto
+11/03/2034,13/03/2034,Vencimento (resgate),"100,0000 %",-,Previsto
+11/03/2034,13/03/2034,Pagamento de juros,"3,9000 %",-,Previsto

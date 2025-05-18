@@ -1,0 +1,8 @@
+Data do evento,Data de liquidação,Evento,Percentual / Taxa,Valor pago,Status
+12/06/2025,12/06/2025,Pagamento de juros,"0,6000 %",-,Previsto
+12/12/2025,12/12/2025,Pagamento de juros,"0,6000 %",-,Previsto
+12/06/2026,12/06/2026,Pagamento de juros,"0,6000 %",-,Previsto
+12/12/2026,14/12/2026,Pagamento de juros,"0,6000 %",-,Previsto
+12/06/2027,14/06/2027,Pagamento de juros,"0,6000 %",-,Previsto
+12/12/2027,13/12/2027,Vencimento (resgate),"100,0000 %",-,Previsto
+12/12/2027,13/12/2027,Pagamento de juros,"0,6000 %",-,Previsto

@@ -1,0 +1,15 @@
+Data do evento,Data de liquidação,Evento,Percentual / Taxa,Valor pago,Status
+28/11/2024,28/11/2024,Incorporacao de juros,"1,0000 %","R$ 0,067276",Liquidado
+28/05/2025,28/05/2025,Incorporacao de juros,"1,0000 %",-,Previsto
+28/11/2025,28/11/2025,Incorporacao de juros,"1,0000 %",-,Previsto
+28/05/2026,28/05/2026,Incorporacao de juros,"1,0000 %",-,Previsto
+28/11/2026,30/11/2026,Incorporacao de juros,"1,0000 %",-,Previsto
+28/05/2027,28/05/2027,Incorporacao de juros,"1,0000 %",-,Previsto
+28/11/2027,29/11/2027,Incorporacao de juros,"1,0000 %",-,Previsto
+28/05/2028,29/05/2028,Incorporacao de juros,"1,0000 %",-,Previsto
+28/11/2028,28/11/2028,Incorporacao de juros,"1,0000 %",-,Previsto
+28/05/2029,28/05/2029,Incorporacao de juros,"1,0000 %",-,Previsto
+28/11/2029,28/11/2029,Incorporacao de juros,"1,0000 %",-,Previsto
+28/05/2030,28/05/2030,Incorporacao de juros,"1,0000 %",-,Previsto
+28/11/2030,28/11/2030,Vencimento (resgate),"100,0000 %",-,Previsto
+28/11/2030,28/11/2030,Pagamento de juros,"1,0000 %",-,Previsto

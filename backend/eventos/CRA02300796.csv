@@ -1,0 +1,80 @@
+Data do evento,Data de liquidação,Evento,Percentual / Taxa,Valor pago,Status
+15/05/2023,15/05/2023,Pagamento de juros,"8,9555 %","R$ 3,078270",Liquidado
+15/06/2023,15/06/2023,Pagamento de juros,"8,9555 %","R$ 7,558681",Liquidado
+17/07/2023,17/07/2023,Pagamento de juros,"8,9555 %","R$ 7,552636",Liquidado
+15/08/2023,15/08/2023,Pagamento de juros,"8,9555 %","R$ 7,216753",Liquidado
+15/09/2023,15/09/2023,Pagamento de juros,"8,9555 %","R$ 7,579093",Liquidado
+16/10/2023,16/10/2023,Pagamento de juros,"8,9555 %","R$ 6,905649",Liquidado
+16/11/2023,16/11/2023,Pagamento de juros,"8,9555 %","R$ 7,269570",Liquidado
+15/12/2023,15/12/2023,Pagamento de juros,"8,9555 %","R$ 7,289928",Liquidado
+15/01/2024,15/01/2024,Pagamento de juros,"8,9555 %","R$ 6,630326",Liquidado
+15/02/2024,15/02/2024,Pagamento de juros,"8,9555 %","R$ 7,361544",Liquidado
+15/03/2024,15/03/2024,Pagamento de juros,"8,9555 %","R$ 7,422640",Liquidado
+15/04/2024,15/04/2024,Pagamento de juros,"8,9555 %","R$ 7,079283",Liquidado
+15/05/2024,15/05/2024,Pagamento de juros,"8,9555 %","R$ 7,462761",Liquidado
+17/06/2024,17/06/2024,Pagamento de juros,"8,9555 %","R$ 7,855435",Liquidado
+15/07/2024,15/07/2024,Pagamento de juros,"8,9555 %","R$ 7,153867",Liquidado
+15/08/2024,15/08/2024,Pagamento de juros,"8,9555 %","R$ 8,262434",Liquidado
+16/09/2024,16/09/2024,Pagamento de juros,"8,9555 %","R$ 7,900275",Liquidado
+15/10/2024,15/10/2024,Pagamento de juros,"8,9555 %","R$ 7,573059",Liquidado
+18/11/2024,18/11/2024,Pagamento de juros,"8,9555 %","R$ 8,343589",Liquidado
+16/12/2024,16/12/2024,Pagamento de juros,"8,9555 %","R$ 6,914695",Liquidado
+15/01/2025,15/01/2025,Pagamento de juros,"8,9555 %","R$ 7,317720",Liquidado
+17/02/2025,17/02/2025,Pagamento de juros,"8,9555 %","R$ 8,433152",Liquidado
+17/03/2025,17/03/2025,Pagamento de juros,"8,9555 %","R$ 6,680626",Liquidado
+15/04/2025,15/04/2025,Pagamento de juros,"8,9555 %","R$ 7,841719",Liquidado
+15/05/2025,15/05/2025,Pagamento de juros,"8,9555 %","R$ 7,122975",Liquidado
+15/06/2025,16/06/2025,Pagamento de juros,"8,9555 %",-,Previsto
+15/07/2025,15/07/2025,Pagamento de juros,"8,9555 %",-,Previsto
+15/08/2025,15/08/2025,Pagamento de juros,"8,9555 %",-,Previsto
+15/09/2025,15/09/2025,Pagamento de juros,"8,9555 %",-,Previsto
+15/10/2025,15/10/2025,Pagamento de juros,"8,9555 %",-,Previsto
+15/11/2025,17/11/2025,Pagamento de juros,"8,9555 %",-,Previsto
+15/12/2025,15/12/2025,Pagamento de juros,"8,9555 %",-,Previsto
+15/01/2026,15/01/2026,Pagamento de juros,"8,9555 %",-,Previsto
+15/02/2026,18/02/2026,Pagamento de juros,"8,9555 %",-,Previsto
+15/03/2026,16/03/2026,Pagamento de juros,"8,9555 %",-,Previsto
+15/04/2026,15/04/2026,Pagamento de juros,"8,9555 %",-,Previsto
+15/05/2026,15/05/2026,Pagamento de juros,"8,9555 %",-,Previsto
+15/06/2026,15/06/2026,Pagamento de juros,"8,9555 %",-,Previsto
+15/07/2026,15/07/2026,Pagamento de juros,"8,9555 %",-,Previsto
+15/08/2026,17/08/2026,Pagamento de juros,"8,9555 %",-,Previsto
+15/09/2026,15/09/2026,Pagamento de juros,"8,9555 %",-,Previsto
+15/10/2026,15/10/2026,Pagamento de juros,"8,9555 %",-,Previsto
+15/11/2026,16/11/2026,Pagamento de juros,"8,9555 %",-,Previsto
+15/12/2026,15/12/2026,Pagamento de juros,"8,9555 %",-,Previsto
+15/01/2027,15/01/2027,Pagamento de juros,"8,9555 %",-,Previsto
+15/02/2027,15/02/2027,Pagamento de juros,"8,9555 %",-,Previsto
+15/03/2027,15/03/2027,Pagamento de juros,"8,9555 %",-,Previsto
+15/04/2027,15/04/2027,Pagamento de juros,"8,9555 %",-,Previsto
+15/05/2027,17/05/2027,Pagamento de juros,"8,9555 %",-,Previsto
+15/06/2027,15/06/2027,Pagamento de juros,"8,9555 %",-,Previsto
+15/07/2027,15/07/2027,Pagamento de juros,"8,9555 %",-,Previsto
+15/08/2027,16/08/2027,Pagamento de juros,"8,9555 %",-,Previsto
+15/09/2027,15/09/2027,Pagamento de juros,"8,9555 %",-,Previsto
+15/10/2027,15/10/2027,Pagamento de juros,"8,9555 %",-,Previsto
+15/11/2027,16/11/2027,Pagamento de juros,"8,9555 %",-,Previsto
+15/12/2027,15/12/2027,Pagamento de juros,"8,9555 %",-,Previsto
+15/01/2028,17/01/2028,Pagamento de juros,"8,9555 %",-,Previsto
+15/02/2028,15/02/2028,Pagamento de juros,"8,9555 %",-,Previsto
+15/03/2028,15/03/2028,Pagamento de juros,"8,9555 %",-,Previsto
+15/04/2028,17/04/2028,Pagamento de juros,"8,9555 %",-,Previsto
+15/05/2028,15/05/2028,Pagamento de juros,"8,9555 %",-,Previsto
+15/06/2028,16/06/2028,Pagamento de juros,"8,9555 %",-,Previsto
+15/07/2028,17/07/2028,Pagamento de juros,"8,9555 %",-,Previsto
+15/08/2028,15/08/2028,Pagamento de juros,"8,9555 %",-,Previsto
+15/09/2028,15/09/2028,Pagamento de juros,"8,9555 %",-,Previsto
+15/10/2028,16/10/2028,Pagamento de juros,"8,9555 %",-,Previsto
+15/11/2028,16/11/2028,Pagamento de juros,"8,9555 %",-,Previsto
+15/12/2028,15/12/2028,Pagamento de juros,"8,9555 %",-,Previsto
+15/01/2029,15/01/2029,Pagamento de juros,"8,9555 %",-,Previsto
+15/02/2029,15/02/2029,Pagamento de juros,"8,9555 %",-,Previsto
+15/03/2029,15/03/2029,Pagamento de juros,"8,9555 %",-,Previsto
+15/04/2029,16/04/2029,Pagamento de juros,"8,9555 %",-,Previsto
+15/05/2029,15/05/2029,Pagamento de juros,"8,9555 %",-,Previsto
+15/06/2029,15/06/2029,Pagamento de juros,"8,9555 %",-,Previsto
+15/07/2029,16/07/2029,Pagamento de juros,"8,9555 %",-,Previsto
+15/08/2029,15/08/2029,Pagamento de juros,"8,9555 %",-,Previsto
+15/09/2029,17/09/2029,Pagamento de juros,"8,9555 %",-,Previsto
+15/10/2029,15/10/2029,Vencimento (resgate),"100,0000 %",-,Previsto
+15/10/2029,15/10/2029,Pagamento de juros,"8,9555 %",-,Previsto

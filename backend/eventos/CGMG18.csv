@@ -1,0 +1,31 @@
+Data do evento,Data de liquidação,Evento,Percentual / Taxa,Valor pago,Status
+17/02/2021,17/02/2021,Pagamento de juros,"5,2700 %","R$ 23,384265",Liquidado
+16/08/2021,16/08/2021,Pagamento de juros,"5,2700 %","R$ 28,069617",Liquidado
+15/02/2022,15/02/2022,Pagamento de juros,"5,2700 %","R$ 30,129285",Liquidado
+15/08/2022,15/08/2022,Pagamento de juros,"5,2700 %","R$ 30,645754",Liquidado
+15/02/2023,15/02/2023,Pagamento de juros,"5,2700 %","R$ 32,123323",Liquidado
+15/08/2023,15/08/2023,Pagamento de juros,"5,2700 %","R$ 31,609006",Liquidado
+15/02/2024,15/02/2024,Pagamento de juros,"5,2700 %","R$ 32,508647",Liquidado
+15/08/2024,15/08/2024,Amortizacao,"10,5882 %","R$ 137,775706",Liquidado
+15/08/2024,15/08/2024,Pagamento de juros,"5,2700 %","R$ 34,119039",Liquidado
+15/02/2025,17/02/2025,Pagamento de juros,"5,2700 %",-,Previsto
+15/08/2025,15/08/2025,Amortizacao,"12,5000 %",-,Previsto
+15/08/2025,15/08/2025,Pagamento de juros,"5,2700 %",-,Previsto
+15/02/2026,18/02/2026,Pagamento de juros,"5,2700 %",-,Previsto
+15/08/2026,17/08/2026,Amortizacao,"15,0376 %",-,Previsto
+15/08/2026,17/08/2026,Pagamento de juros,"5,2700 %",-,Previsto
+15/02/2027,15/02/2027,Pagamento de juros,"5,2700 %",-,Previsto
+15/08/2027,16/08/2027,Amortizacao,"18,5841 %",-,Previsto
+15/08/2027,16/08/2027,Pagamento de juros,"5,2700 %",-,Previsto
+15/02/2028,15/02/2028,Pagamento de juros,"5,2700 %",-,Previsto
+15/08/2028,15/08/2028,Amortizacao,"23,9130 %",-,Previsto
+15/08/2028,15/08/2028,Pagamento de juros,"5,2700 %",-,Previsto
+15/02/2029,15/02/2029,Pagamento de juros,"5,2700 %",-,Previsto
+15/08/2029,15/08/2029,Amortizacao,"32,8571 %",-,Previsto
+15/08/2029,15/08/2029,Pagamento de juros,"5,2700 %",-,Previsto
+15/02/2030,15/02/2030,Pagamento de juros,"5,2700 %",-,Previsto
+15/08/2030,15/08/2030,Amortizacao,"48,9362 %",-,Previsto
+15/08/2030,15/08/2030,Pagamento de juros,"5,2700 %",-,Previsto
+15/02/2031,17/02/2031,Pagamento de juros,"5,2700 %",-,Previsto
+15/08/2031,15/08/2031,Vencimento (resgate),"100,0000 %",-,Previsto
+15/08/2031,15/08/2031,Pagamento de juros,"5,2700 %",-,Previsto

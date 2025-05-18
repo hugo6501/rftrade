@@ -1,0 +1,36 @@
+Data do evento,Data de liquidação,Evento,Percentual / Taxa,Valor pago,Status
+25/02/2025,25/02/2025,Pagamento de juros,"4,1000 %","R$ 14,800000",Liquidado
+27/05/2025,27/05/2025,Pagamento de juros,"4,1000 %",-,Previsto
+25/08/2025,25/08/2025,Pagamento de juros,"4,1000 %",-,Previsto
+25/11/2025,25/11/2025,Amortizacao,"9,0900 %",-,Previsto
+25/11/2025,25/11/2025,Pagamento de juros,"4,1000 %",-,Previsto
+25/02/2026,25/02/2026,Pagamento de juros,"4,1000 %",-,Previsto
+26/05/2026,26/05/2026,Amortizacao,"9,9989 %",-,Previsto
+26/05/2026,26/05/2026,Pagamento de juros,"4,1000 %",-,Previsto
+25/08/2026,25/08/2026,Pagamento de juros,"4,1000 %",-,Previsto
+25/11/2026,25/11/2026,Amortizacao,"11,1098 %",-,Previsto
+25/11/2026,25/11/2026,Pagamento de juros,"4,1000 %",-,Previsto
+25/02/2027,25/02/2027,Pagamento de juros,"4,1000 %",-,Previsto
+25/05/2027,25/05/2027,Amortizacao,"12,4983 %",-,Previsto
+25/05/2027,25/05/2027,Pagamento de juros,"4,1000 %",-,Previsto
+25/08/2027,25/08/2027,Pagamento de juros,"4,1000 %",-,Previsto
+26/11/2027,26/11/2027,Amortizacao,"14,2835 %",-,Previsto
+26/11/2027,26/11/2027,Pagamento de juros,"4,1000 %",-,Previsto
+25/02/2028,25/02/2028,Pagamento de juros,"4,1000 %",-,Previsto
+25/05/2028,25/05/2028,Amortizacao,"16,6636 %",-,Previsto
+25/05/2028,25/05/2028,Pagamento de juros,"4,1000 %",-,Previsto
+25/08/2028,25/08/2028,Pagamento de juros,"4,1000 %",-,Previsto
+24/11/2028,24/11/2028,Amortizacao,"19,9956 %",-,Previsto
+24/11/2028,24/11/2028,Pagamento de juros,"4,1000 %",-,Previsto
+25/02/2029,26/02/2029,Pagamento de juros,"4,1000 %",-,Previsto
+25/05/2029,25/05/2029,Amortizacao,"24,9931 %",-,Previsto
+25/05/2029,25/05/2029,Pagamento de juros,"4,1000 %",-,Previsto
+25/08/2029,27/08/2029,Pagamento de juros,"4,1000 %",-,Previsto
+23/11/2029,23/11/2029,Amortizacao,"33,3211 %",-,Previsto
+23/11/2029,23/11/2029,Pagamento de juros,"4,1000 %",-,Previsto
+25/02/2030,25/02/2030,Pagamento de juros,"4,1000 %",-,Previsto
+28/05/2030,28/05/2030,Amortizacao,"49,9725 %",-,Previsto
+28/05/2030,28/05/2030,Pagamento de juros,"4,1000 %",-,Previsto
+25/08/2030,26/08/2030,Pagamento de juros,"4,1000 %",-,Previsto
+25/11/2030,25/11/2030,Vencimento (resgate),"100,0000 %",-,Previsto
+25/11/2030,25/11/2030,Pagamento de juros,"4,1000 %",-,Previsto

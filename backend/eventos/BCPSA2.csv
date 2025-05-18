@@ -1,0 +1,8 @@
+Data do evento,Data de liquidação,Evento,Percentual / Taxa,Valor pago,Status
+28/02/2023,28/02/2023,Pagamento de juros,"1,3700 %","R$ 70,936125",Liquidado
+28/08/2023,28/08/2023,Pagamento de juros,"1,3700 %","R$ 72,423315",Liquidado
+28/02/2024,28/02/2024,Pagamento de juros,"1,3700 %","R$ 65,069523",Liquidado
+28/08/2024,28/08/2024,Pagamento de juros,"1,3700 %","R$ 59,128686",Liquidado
+28/02/2025,28/02/2025,Pagamento de juros,"1,3700 %","R$ 64,184354",Liquidado
+28/08/2025,28/08/2025,Vencimento (resgate),"100,0000 %",-,Previsto
+28/08/2025,28/08/2025,Pagamento de juros,"1,3700 %",-,Previsto

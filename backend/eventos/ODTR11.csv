@@ -1,0 +1,15 @@
+Data do evento,Data de liquidação,Evento,Percentual / Taxa,Valor pago,Status
+15/10/2014,15/10/2014,Pagamento de juros,"6,7000 %","R$ 647,370078",Liquidado
+15/10/2015,15/10/2015,Pagamento de juros,"6,7000 %","R$ 775,656841",Liquidado
+17/10/2016,17/10/2016,Pagamento de juros,"6,7000 %","R$ 844,863286",Liquidado
+16/10/2017,16/10/2017,Pagamento de juros,"6,7000 %","R$ 859,204310",Liquidado
+15/10/2018,15/10/2018,Pagamento de juros,"6,7000 %","R$ 894,382957",Liquidado
+17/07/2019,17/07/2019,Premio,"0,0000%","R$ 14,553915",Liquidado
+15/10/2019,15/10/2019,Pagamento de juros,"6,7000 %","R$ 931,712137",Liquidado
+15/10/2020,15/10/2020,Pagamento de juros,"6,7000 %","R$ 956,986657",Liquidado
+15/10/2021,15/10/2021,Pagamento de juros,"6,7000 %","R$ 1.055,043219",Liquidado
+17/10/2022,17/10/2022,Pagamento de juros,"6,7000 %","R$ 1.135,329719",Liquidado
+16/10/2023,16/10/2023,Pagamento de juros,"6,7000 %","R$ 1.184,413775",Liquidado
+15/10/2024,15/10/2024,Pagamento de juros,"6,7000 %","R$ 1.247,040414",Liquidado
+15/10/2025,15/10/2025,Amortizacao,"100,0000 %",-,Previsto
+15/10/2025,15/10/2025,Pagamento de juros,"6,7000 %",-,Previsto

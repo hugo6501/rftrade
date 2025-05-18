@@ -1,0 +1,28 @@
+Data do evento,Data de liquidação,Evento,Percentual / Taxa,Valor pago,Status
+16/08/2021,16/08/2021,Pagamento de juros,"5,1314 %","R$ 11,615481",Liquidado
+16/11/2021,16/11/2021,Pagamento de juros,"5,1314 %","R$ 13,059771",Liquidado
+15/02/2022,15/02/2022,Pagamento de juros,"5,1314 %","R$ 14,002034",Liquidado
+16/05/2022,16/05/2022,Pagamento de juros,"5,1314 %","R$ 13,400975",Liquidado
+15/08/2022,15/08/2022,Pagamento de juros,"5,1314 %","R$ 14,365190",Liquidado
+16/11/2022,16/11/2022,Pagamento de juros,"5,1314 %","R$ 14,130463",Liquidado
+15/02/2023,15/02/2023,Pagamento de juros,"5,1314 %","R$ 14,810580",Liquidado
+15/05/2023,15/05/2023,Amortizacao,"14,2857 %","R$ 166,409226",Liquidado
+15/05/2023,15/05/2023,Pagamento de juros,"5,1314 %","R$ 13,493698",Liquidado
+15/08/2023,15/08/2023,Pagamento de juros,"5,1314 %","R$ 13,005971",Liquidado
+16/11/2023,16/11/2023,Amortizacao,"16,6667 %","R$ 168,080105",Liquidado
+16/11/2023,16/11/2023,Pagamento de juros,"5,1314 %","R$ 12,695518",Liquidado
+15/02/2024,15/02/2024,Pagamento de juros,"5,1314 %","R$ 10,371272",Liquidado
+15/05/2024,15/05/2024,Amortizacao,"20,0000 %","R$ 172,546482",Liquidado
+15/05/2024,15/05/2024,Pagamento de juros,"5,1314 %","R$ 10,687294",Liquidado
+15/08/2024,15/08/2024,Pagamento de juros,"5,1314 %","R$ 9,060683",Liquidado
+18/11/2024,18/11/2024,Amortizacao,"25,0000 %","R$ 176,077113",Liquidado
+18/11/2024,18/11/2024,Pagamento de juros,"5,1314 %","R$ 9,291368",Liquidado
+17/02/2025,17/02/2025,Pagamento de juros,"5,1314 %","R$ 6,613826",Liquidado
+15/05/2025,15/05/2025,Amortizacao,"33,3333 %","R$ 182,087942",Liquidado
+15/05/2025,15/05/2025,Pagamento de juros,"5,1314 %","R$ 6,327876",Liquidado
+15/08/2025,15/08/2025,Pagamento de juros,"5,1314 %",-,Previsto
+15/11/2025,17/11/2025,Amortizacao,"50,0000 %",-,Previsto
+15/11/2025,17/11/2025,Pagamento de juros,"5,1314 %",-,Previsto
+15/02/2026,18/02/2026,Pagamento de juros,"5,1314 %",-,Previsto
+15/05/2026,15/05/2026,Vencimento (resgate),"100,0000 %",-,Previsto
+15/05/2026,15/05/2026,Pagamento de juros,"5,1314 %",-,Previsto

@@ -1,0 +1,39 @@
+Data do evento,Data de liquidação,Evento,Percentual / Taxa,Valor pago,Status
+17/10/2022,17/10/2022,Pagamento de juros,"2,0000 %","R$ 5,880000",Liquidado
+16/11/2022,16/11/2022,Pagamento de juros,"2,0000 %","R$ 11,790000",Liquidado
+15/12/2022,15/12/2022,Pagamento de juros,"2,0000 %","R$ 12,380000",Liquidado
+16/01/2023,16/01/2023,Pagamento de juros,"2,0000 %","R$ 12,980000",Liquidado
+15/02/2023,15/02/2023,Pagamento de juros,"2,0000 %","R$ 12,980000",Liquidado
+15/03/2023,15/03/2023,Pagamento de juros,"2,0000 %","R$ 10,600000",Liquidado
+17/04/2023,17/04/2023,Pagamento de juros,"2,0000 %","R$ 12,980000",Liquidado
+15/05/2023,15/05/2023,Pagamento de juros,"2,0000 %","R$ 10,600000",Liquidado
+15/06/2023,15/06/2023,Pagamento de juros,"2,0000 %","R$ 12,980000",Liquidado
+17/07/2023,17/07/2023,Pagamento de juros,"2,0000 %","R$ 12,980000",Liquidado
+15/08/2023,15/08/2023,Pagamento de juros,"2,0000 %","R$ 12,280000",Liquidado
+15/09/2023,15/09/2023,Pagamento de juros,"2,0000 %","R$ 12,590000",Liquidado
+16/10/2023,16/10/2023,Pagamento de juros,"2,0000 %","R$ 11,190000",Liquidado
+16/11/2023,16/11/2023,Pagamento de juros,"2,0000 %","R$ 11,530000",Liquidado
+15/12/2023,15/12/2023,Pagamento de juros,"2,0000 %","R$ 11,260000",Liquidado
+15/01/2024,15/01/2024,Pagamento de juros,"2,0000 %","R$ 9,860000",Liquidado
+15/02/2024,15/02/2024,Pagamento de juros,"2,0000 %","R$ 10,780000",Liquidado
+15/03/2024,15/03/2024,Pagamento de juros,"2,0000 %","R$ 10,510000",Liquidado
+15/04/2024,15/04/2024,Pagamento de juros,"2,0000 %","R$ 9,750000",Liquidado
+15/05/2024,15/05/2024,Pagamento de juros,"2,0000 %","R$ 10,110000",Liquidado
+17/06/2024,17/06/2024,Pagamento de juros,"2,0000 %","R$ 10,420000",Liquidado
+15/07/2024,15/07/2024,Pagamento de juros,"2,0000 %","R$ 9,460000",Liquidado
+15/08/2024,15/08/2024,Pagamento de juros,"2,0000 %","R$ 10,890000",Liquidado
+16/09/2024,16/09/2024,Pagamento de juros,"2,0000 %","R$ 10,420000",Liquidado
+15/10/2024,15/10/2024,Pagamento de juros,"2,0000 %","R$ 10,080000",Liquidado
+18/11/2024,18/11/2024,Pagamento de juros,"2,0000 %","R$ 11,170000",Liquidado
+16/12/2024,16/12/2024,Pagamento de juros,"2,0000 %","R$ 9,500000",Liquidado
+15/01/2025,15/01/2025,Pagamento de juros,"2,0000 %","R$ 10,720000",Liquidado
+17/02/2025,17/02/2025,Pagamento de juros,"2,0000 %","R$ 12,750000",Liquidado
+17/03/2025,17/03/2025,Pagamento de juros,"2,0000 %","R$ 10,380000",Liquidado
+04/04/2025,04/04/2025,Premio,"0,0000%","R$ 15,069994",Liquidado
+15/04/2025,15/04/2025,Pagamento de juros,"2,0000 %","R$ 12,580000",Liquidado
+15/05/2025,15/05/2025,Pagamento de juros,"2,0000 %","R$ 11,580000",Liquidado
+15/06/2025,16/06/2025,Pagamento de juros,"2,0000 %",-,Previsto
+15/07/2025,15/07/2025,Pagamento de juros,"2,0000 %",-,Previsto
+15/08/2025,15/08/2025,Pagamento de juros,"2,0000 %",-,Previsto
+15/09/2025,15/09/2025,Vencimento (resgate),"100,0000 %",-,Previsto
+15/09/2025,15/09/2025,Pagamento de juros,"2,0000 %",-,Previsto

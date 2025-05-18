@@ -1,0 +1,18 @@
+Data do evento,Data de liquidação,Evento,Percentual / Taxa,Valor pago,Status
+25/08/2025,25/08/2025,Pagamento de juros,"1,2500 %",-,Previsto
+25/02/2026,25/02/2026,Pagamento de juros,"1,2500 %",-,Previsto
+25/08/2026,25/08/2026,Pagamento de juros,"1,2500 %",-,Previsto
+25/02/2027,25/02/2027,Pagamento de juros,"1,2500 %",-,Previsto
+25/08/2027,25/08/2027,Pagamento de juros,"1,2500 %",-,Previsto
+25/02/2028,25/02/2028,Pagamento de juros,"1,2500 %",-,Previsto
+25/08/2028,25/08/2028,Pagamento de juros,"1,2500 %",-,Previsto
+25/02/2029,26/02/2029,Pagamento de juros,"1,2500 %",-,Previsto
+25/08/2029,27/08/2029,Pagamento de juros,"1,2500 %",-,Previsto
+25/02/2030,25/02/2030,Amortizacao,"33,3333 %",-,Previsto
+25/02/2030,25/02/2030,Pagamento de juros,"1,2500 %",-,Previsto
+25/08/2030,26/08/2030,Pagamento de juros,"1,2500 %",-,Previsto
+25/02/2031,26/02/2031,Amortizacao,"50,0000 %",-,Previsto
+25/02/2031,26/02/2031,Pagamento de juros,"1,2500 %",-,Previsto
+25/08/2031,25/08/2031,Pagamento de juros,"1,2500 %",-,Previsto
+25/02/2032,25/02/2032,Vencimento (resgate),"100,0000 %",-,Previsto
+25/02/2032,25/02/2032,Pagamento de juros,"1,2500 %",-,Previsto

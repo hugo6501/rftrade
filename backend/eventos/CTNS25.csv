@@ -1,0 +1,16 @@
+Data do evento,Data de liquidação,Evento,Percentual / Taxa,Valor pago,Status
+10/12/2019,10/12/2019,Pagamento de juros,"1,1500 %","R$ 31,591711",Liquidado
+10/06/2020,10/06/2020,Pagamento de juros,"1,1500 %","R$ 24,589786",Liquidado
+10/12/2020,10/12/2020,Pagamento de juros,"1,1500 %","R$ 15,907335",Liquidado
+10/06/2021,10/06/2021,Pagamento de juros,"1,1500 %","R$ 17,267040",Liquidado
+10/12/2021,10/12/2021,Pagamento de juros,"1,1500 %","R$ 33,624035",Liquidado
+10/06/2022,10/06/2022,Pagamento de juros,"1,1500 %","R$ 58,901527",Liquidado
+12/12/2022,12/12/2022,Pagamento de juros,"1,1500 %","R$ 71,391732",Liquidado
+12/06/2023,12/06/2023,Pagamento de juros,"1,1500 %","R$ 70,994415",Liquidado
+11/12/2023,11/12/2023,Pagamento de juros,"1,1500 %","R$ 69,042680",Liquidado
+10/06/2024,10/06/2024,Pagamento de juros,"1,1500 %","R$ 58,356916",Liquidado
+10/12/2024,10/12/2024,Pagamento de juros,"1,1500 %","R$ 59,058050",Liquidado
+10/06/2025,10/06/2025,Pagamento de juros,"1,1500 %",-,Previsto
+10/12/2025,10/12/2025,Pagamento de juros,"1,1500 %",-,Previsto
+10/06/2026,10/06/2026,Vencimento (resgate),"100,0000 %",-,Previsto
+10/06/2026,10/06/2026,Pagamento de juros,"1,1500 %",-,Previsto

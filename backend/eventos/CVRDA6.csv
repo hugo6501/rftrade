@@ -1,0 +1,45 @@
+Data do evento,Data de liquidação,Evento,Percentual / Taxa,Valor pago,Status
+31/03/2004,31/03/2004,Participacao,"0,0000%","R$ 0,012062",Liquidado
+31/03/2005,31/03/2005,Participacao,"0,0000%","R$ 0,019005",Liquidado
+30/09/2005,30/09/2005,Participacao,"0,0000%","R$ 0,012456",Liquidado
+31/03/2006,31/03/2006,Participacao,"0,0000%","R$ 0,011557",Liquidado
+02/10/2006,02/10/2006,Participacao,"0,0000%","R$ 0,021564",Liquidado
+02/04/2007,02/04/2007,Participacao,"0,0000%","R$ 0,031087",Liquidado
+01/10/2007,01/10/2007,Participacao,"0,0000%","R$ 0,025455",Liquidado
+31/03/2008,31/03/2008,Participacao,"0,0000%","R$ 0,022239",Liquidado
+30/09/2008,30/09/2008,Participacao,"0,0000%","R$ 0,028621",Liquidado
+31/03/2009,31/03/2009,Participacao,"0,0000%","R$ 0,020278",Liquidado
+30/09/2009,30/09/2009,Participacao,"0,0000%","R$ 0,018610",Liquidado
+31/03/2010,31/03/2010,Participacao,"0,0000%","R$ 0,022283",Liquidado
+30/09/2010,30/09/2010,Participacao,"0,0000%","R$ 0,021439",Liquidado
+31/03/2011,31/03/2011,Participacao,"0,0000%","R$ 0,019122",Liquidado
+07/04/2011,07/04/2011,Participacao,"0,0000%","R$ 0,015467",Liquidado
+01/06/2011,01/06/2011,Incorporacao de juros,"0,0000%","R$ 0,022742",Liquidado
+30/09/2011,30/09/2011,Participacao,"0,0000%","R$ 0,028243",Liquidado
+02/04/2012,02/04/2012,Participacao,"0,0000%","R$ 0,029336",Liquidado
+01/10/2012,01/10/2012,Participacao,"0,0000%","R$ 0,023391",Liquidado
+02/04/2013,02/04/2013,Participacao,"0,0000%","R$ 0,033898",Liquidado
+01/10/2013,01/10/2013,Participacao,"0,0000%","R$ 0,022900",Liquidado
+01/04/2014,01/04/2014,Participacao,"0,0000%","R$ 0,318470",Liquidado
+01/10/2014,01/10/2014,Participacao,"0,0000%","R$ 0,413654",Liquidado
+01/04/2015,01/04/2015,Participacao,"0,0000%","R$ 0,319464",Liquidado
+01/10/2015,01/10/2015,Participacao,"0,0000%","R$ 0,264663",Liquidado
+01/04/2016,01/04/2016,Participacao,"0,0000%","R$ 0,329581",Liquidado
+03/10/2016,03/10/2016,Participacao,"0,0000%","R$ 0,422570",Liquidado
+03/04/2017,03/04/2017,Participacao,"0,0000%","R$ 0,620127",Liquidado
+02/10/2017,02/10/2017,Participacao,"0,0000%","R$ 0,581174",Liquidado
+03/04/2018,03/04/2018,Participacao,"0,0000%","R$ 0,689033",Liquidado
+02/10/2018,02/10/2018,Participacao,"0,0000%","R$ 0,671600",Liquidado
+02/04/2019,02/04/2019,Participacao,"0,0000%","R$ 0,982825",Liquidado
+01/10/2019,01/10/2019,Participacao,"0,0000%","R$ 1,013911",Liquidado
+01/04/2020,01/04/2020,Participacao,"0,0000%","R$ 1,302383",Liquidado
+01/10/2020,01/10/2020,Participacao,"0,0000%","R$ 1,271221",Liquidado
+31/03/2021,01/04/2021,Participacao,"0,0000%","R$ 2,762474",Liquidado
+30/09/2021,01/10/2021,Participacao,"0,0000%","R$ 3,201633",Liquidado
+30/09/2022,03/10/2022,Participacao,"0,0000%","R$ 1,841096",Liquidado
+31/03/2023,03/04/2023,Participacao,"0,0000%","R$ 1,640621",Liquidado
+02/10/2023,03/10/2023,Participacao,"0,0000%","R$ 1,378039",Liquidado
+02/04/2024,02/04/2024,Participacao,"0,0000%","R$ 1,970507",Liquidado
+01/10/2024,01/10/2024,Participacao,"0,0000%","R$ 1,356553",Liquidado
+01/04/2025,01/04/2025,Participacao,"0,0000%","R$ 1,955445",Liquidado
+01/01/2100,01/01/2100,Vencimento (resgate),"200,0000 %",-,Previsto

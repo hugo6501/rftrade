@@ -1,0 +1,19 @@
+Data do evento,Data de liquidação,Evento,Percentual / Taxa,Valor pago,Status
+15/03/2024,15/03/2024,Pagamento de juros,"7,1149 %","R$ 32,077507",Liquidado
+31/07/2024,31/07/2024,Premio,"0,0000%","R$ 7,974197",Liquidado
+16/09/2024,16/09/2024,Pagamento de juros,"7,1149 %","R$ 36,985523",Liquidado
+15/03/2025,17/03/2025,Pagamento de juros,"7,1149 %",-,Previsto
+15/09/2025,15/09/2025,Pagamento de juros,"7,1149 %",-,Previsto
+15/03/2026,16/03/2026,Pagamento de juros,"7,1149 %",-,Previsto
+15/09/2026,15/09/2026,Pagamento de juros,"7,1149 %",-,Previsto
+15/03/2027,15/03/2027,Pagamento de juros,"7,1149 %",-,Previsto
+15/09/2027,15/09/2027,Amortizacao,"20,0000 %",-,Previsto
+15/09/2027,15/09/2027,Pagamento de juros,"7,1149 %",-,Previsto
+15/03/2028,15/03/2028,Amortizacao,"25,0000 %",-,Previsto
+15/03/2028,15/03/2028,Pagamento de juros,"7,1149 %",-,Previsto
+15/09/2028,15/09/2028,Amortizacao,"33,3333 %",-,Previsto
+15/09/2028,15/09/2028,Pagamento de juros,"7,1149 %",-,Previsto
+15/03/2029,15/03/2029,Amortizacao,"50,0000 %",-,Previsto
+15/03/2029,15/03/2029,Pagamento de juros,"7,1149 %",-,Previsto
+17/09/2029,17/09/2029,Vencimento (resgate),"100,0000 %",-,Previsto
+17/09/2029,17/09/2029,Pagamento de juros,"7,1149 %",-,Previsto
