@@ -1,0 +1,98 @@
+# 🚀 Deploy no Render – Projeto RFTRADE
+
+Este guia documenta o processo completo de deploy do projeto RFTRADE no Render, com separação de frontend, backend e coletor agendado.
+
+---
+
+## 🌐 Serviços Criados
+
+| Tipo       | Nome                 | URL                                                 |
+|------------|----------------------|------------------------------------------------------|
+| Backend    | `rftrade-backend`    | https://rftrade-backend.onrender.com                |
+| Frontend   | `rftrade-frontend`   | https://rftrade-frontend.onrender.com               |
+| Coletor    | `rftrade-dow`        | job interno, sem URL pública                      |
+
+---
+
+## 🔧 1. Backend (Flask API)
+
+- Tipo: **Web Service**
+- Diretório raiz: `backend`
+- Build command:
+  ```bash
+  pip install -r requirements.txt
+  ```
+- Start command:
+  ```bash
+  python app.py
+  ```
+- Porta: Render detecta automaticamente pela `PORT`
+
+---
+
+## 🎨 2. Frontend (Dash)
+
+- Tipo: **Web Service**
+- Diretório raiz: `frontend`
+- Build command:
+  ```bash
+  pip install -r requirements.txt
+  ```
+- Start command:
+  ```bash
+  python frontend_dash.py
+  ```
+- Modifique `frontend_dash.py` para apontar para:
+  ```python
+  response = requests.post("https://rftrade-backend.onrender.com/renderizar", ...)
+  ```
+
+---
+
+## ⏰ 3. Coletor Agendado (dow.py)
+
+- Tipo: **Background Worker**
+- Diretório raiz: `dow`
+- Build command:
+  ```bash
+  pip install -r requirements.txt
+  ```
+- Start command:
+  ```bash
+  python dow.py
+  ```
+
+### 🔁 Agendamento (Job Cron):
+- Acesse aba **Jobs → New Job**
+- Comando: `python dow.py`
+- Cron: `0 7 * * *` → Executa às 4h da manhã (horário de Brasília)
+
+---
+
+## 📁 Diretórios importantes
+
+- `backend/datasets/` → arquivos .csv com ativos, curva zero, etc.
+- `backend/eventos/` → arquivos .csv por ativo com eventos
+- `dow/` → scripts de coleta
+
+---
+
+## ✅ Checklist de Produção
+
+- [x] Deploy do backend concluído
+- [x] Deploy do frontend configurado com URL do backend
+- [x] Script `dow.py` funcionando localmente e via Render
+- [x] Cron job configurado para atualização automática
+
+---
+
+## 🔐 Notas sobre segurança
+
+- O código sensível (lógica de cálculo) está todo isolado no backend.
+- O frontend apenas envia dados e renderiza as respostas.
+
+---
+
+## 📞 Suporte
+- Hugo Rodrigues (autor do projeto)
+- Desenvolvido com Python, Dash, Flask, Plotly, Selenium e Render
