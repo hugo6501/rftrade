@@ -1,7 +1,7 @@
 # dow/dow.py
 import os
 import glob
-from datetime import datetime
+from datetime import datetime, timedelta
 from dow_funcoes import baixar_debentures_csv, baixar_cris_cras_csv, baixar_curva_zero_csv, baixar_eventos_agenda
 
 DOWNLOAD_DIR = os.path.abspath("../backend/datasets")
