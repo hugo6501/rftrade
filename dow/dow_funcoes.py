@@ -5,6 +5,7 @@ import requests
 import time
 import warnings
 import pandas as pd
+import logging
 from datetime import datetime, timedelta
 from bs4 import BeautifulSoup
 from selenium import webdriver
