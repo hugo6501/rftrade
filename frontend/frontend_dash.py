@@ -59,7 +59,7 @@ def comparar_ativos(n_clicks, ativo1, ativo2, pu_atual, pu_novo, taxa):
         return "", go.Figure(), go.Figure()
 
     try:
-        response = requests.post("https://backend-render-url.onrender.com/renderizar", json={
+        response = requests.post("https://rftrade-backend.onrender.com/renderizar", json={
             "ativo_atual": ativo1,
             "ativo_novo": ativo2,
             "pu_atual": pu_atual,
