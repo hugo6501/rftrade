@@ -109,7 +109,6 @@ def baixar_cris_cras_csv(data_util):
     finally:
         driver.quit()
 
-
 def baixar_curva_zero_csv(data_util):
     nome_csv = f"curva_zero_{data_util}.csv"
     caminho_csv = os.path.join(DOWNLOAD_DIR, nome_csv)
@@ -124,14 +123,37 @@ def baixar_curva_zero_csv(data_util):
 
         with warnings.catch_warnings():
             warnings.simplefilter("ignore")
-            tabelas = pd.read_html(response.text, flavor='bs4')
+            tabelas = pd.read_html(response.text)
 
-        if tabelas:
-            df = tabelas[0]
-            df.to_csv(caminho_csv, index=False)
-            return caminho_csv
-        else:
+        if not tabelas:
+            print("[ERRO] Nenhuma tabela encontrada na página da Curva Zero.")
             return None
+
+        df_curva = tabelas[0].iloc[9:].reset_index(drop=True)
+        df_curva.columns = df_curva.iloc[0].str.strip()
+        df_curva = df_curva.drop(0).reset_index(drop=True)
+        df_curva = df_curva[df_curva[df_curva.columns[0]].notna()].reset_index(drop=True)
+        df_curva = df_curva.iloc[:68].reset_index(drop=True)
+
+        df_curva = df_curva.iloc[:, :4]
+        df_curva.columns = df_curva.columns.str.strip()
+
+        df_curva = df_curva.rename(columns={
+            df_curva.columns[0]: 'Vértices',
+            df_curva.columns[3]: 'Inflação Implícita'
+        })
+
+        df_curva['Vértices'] = df_curva['Vértices'].astype(str).str.replace('[.,]', '', regex=True)
+        df_curva['Vértices'] = pd.to_numeric(df_curva['Vértices'], errors='coerce').astype('Int64')
+
+        for col in df_curva.columns[1:]:
+            df_curva[col] = pd.to_numeric(df_curva[col].astype(str).str.replace(',', '.', regex=False), errors='coerce') / 1000000
+            df_curva[col] = df_curva[col].map(lambda x: f'{x:.6%}'.replace('.', '#').replace(',', '.').replace('#', ',') if pd.notnull(x) else '')
+
+        df_curva.to_csv(caminho_csv, index=False)
+        print("[✓] Curva Zero salva com sucesso.")
+        return caminho_csv
+
     except Exception as e:
         print(f"[ERRO] Curva Zero: {e}")
         return None
