@@ -5,6 +5,7 @@ import requests
 import time
 import warnings
 import logging
+import subprocess
 from datetime import datetime, timedelta
 from bs4 import BeautifulSoup
 from selenium import webdriver
@@ -14,8 +15,8 @@ from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
 
 # Diretório padrão
-DOWNLOAD_DIR = os.path.abspath("datasets")
-EVENTOS_DIR = os.path.abspath("eventos")
+DOWNLOAD_DIR = os.path.abspath("../backend/datasets")
+EVENTOS_DIR = os.path.abspath("../backend/eventos")
 
 # === Função auxiliar para criar diretório ===
 def criar_diretorio(path):
@@ -224,7 +225,7 @@ def baixar_curva_zero_csv(data_util):
         return None
 
 def baixar_eventos_agenda(codigo_ativo):
-    pasta_eventos = "eventos"
+    pasta_eventos = "../backend/eventos"
     nome_arquivo = os.path.join(pasta_eventos, f"{codigo_ativo.upper()}.csv")
 
     if not os.path.exists(pasta_eventos):
@@ -415,6 +416,17 @@ def carregar_dados_unificados():
 
     return pd.DataFrame()
 
+def commit_automatico_git():
+    try:
+        projeto_root = os.path.abspath("..")
+        subprocess.run(["git", "add", "backend/datasets"], cwd=projeto_root)
+        subprocess.run(["git", "add", "backend/eventos"], cwd=projeto_root)
+        subprocess.run(["git", "commit", "-m", "update dados coletados automaticamente"], cwd=projeto_root)
+        subprocess.run(["git", "push"], cwd=projeto_root)
+        print("[✓] Arquivos enviados ao GitHub com sucesso.")
+    except Exception as e:
+        print(f"[ERRO] Falha ao tentar enviar arquivos ao GitHub: {e}")
+
 # === Função principal de execução ===
 if __name__ == '__main__':
     df_unificado = carregar_dados_unificados()
@@ -432,6 +444,8 @@ if __name__ == '__main__':
                 print(f"[ERRO] Falha ao baixar agenda de {codigo}: {e}")
 
     print("[✓] Todas as bases e eventos foram processados.")
+
+    commit_automatico_git()
 
     # Carregar a versão mais recente do unificado
     arquivo_unificado = max(glob.glob(os.path.join(DOWNLOAD_DIR, "ativos_unificados_*.csv")), key=os.path.getmtime)

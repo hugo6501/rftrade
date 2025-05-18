@@ -18,8 +18,8 @@ venv/
 *.zip
 
 # Dados gerados
-backend/datasets/
-backend/eventos/
+# backend/datasets/
+# backend/eventos/
 
 # Navegador Selenium
 anbima_cris_cras_debug.html
