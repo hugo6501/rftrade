@@ -14,8 +14,8 @@ from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
 
 # Diretório padrão
-DOWNLOAD_DIR = os.path.abspath("datasets")
-EVENTOS_DIR = os.path.abspath("eventos")
+DOWNLOAD_DIR = os.path.abspath("../backend/datasets")
+EVENTOS_DIR = os.path.abspath("../backend/eventos")
 
 # === Função auxiliar para criar diretório ===
 def criar_diretorio(path):
