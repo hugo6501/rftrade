@@ -1,4 +1,4 @@
-# frontend_dash.py (Interface Dash separada)
+# frontend_dash.py (Interface Dash corrigida)
 import os
 import pandas as pd
 from datetime import datetime
@@ -66,9 +66,12 @@ def comparar_ativos(n_clicks, ativo1, ativo2, pu_atual, pu_novo, taxa):
             "pu_novo": pu_novo,
             "taxa_operacao": taxa
         })
-        resultado = response.json()
-        print("[DEBUG] Resposta da API:", resultado)  # <--- ADICIONE ISSO
 
+        resultado = response.json()
+        print("[DEBUG] Resposta da API:", resultado)
+
+        if not resultado or "tabela" not in resultado:
+            raise ValueError("Resposta inválida da API")
 
         tabela = dash_table.DataTable(
             columns=[{"name": i, "id": i} for i in resultado["tabela"]["columns"]],
@@ -84,8 +87,8 @@ def comparar_ativos(n_clicks, ativo1, ativo2, pu_atual, pu_novo, taxa):
         return tabela, fig1, fig2
 
     except Exception as e:
+        print("[ERRO] Falha ao processar resposta da API:", e)
         return html.Div(f"Erro ao buscar dados: {e}"), go.Figure(), go.Figure()
 
 if __name__ == '__main__':
     app.run(debug=True, host="0.0.0.0", port=int(os.environ.get("PORT", 8050)))
-
