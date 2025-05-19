@@ -2,6 +2,8 @@
 from flask import Flask, request, jsonify
 from logic.calculos import calcular_comparativo
 import os
+from flask import Response
+import json
 
 app = Flask(__name__)
 
@@ -16,7 +18,7 @@ def renderizar():
             dados.get("pu_novo"),
             dados.get("taxa_operacao")
         )
-        return jsonify(resultado)
+        return Response(json.dumps(resultado, default=lambda o: o.tolist() if hasattr(o, 'tolist') else o), mimetype='application/json')
     except Exception as e:
         import traceback
         print("[ERRO] Erro ao processar request:")

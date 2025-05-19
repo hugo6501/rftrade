@@ -4,6 +4,8 @@ import os
 from datetime import datetime
 import plotly.graph_objs as go
 import numpy as np
+from flask import Response
+import json
 
 DOWNLOAD_DIR = os.path.abspath("datasets")
 EVENTOS_DIR = os.path.abspath("eventos")
@@ -81,7 +83,8 @@ def calcular_comparativo(ativo1, ativo2, pu_atual, pu_novo, taxa):
         for k, v in linha.items():
             linha[k] = safe_convert(v)
 
-    return {
+    # Monta o dicionário com os resultados
+    resultado = {
         "tabela": {
             "columns": cols,
             "data": tabela
