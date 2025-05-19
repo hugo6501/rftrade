@@ -3,10 +3,10 @@ import pandas as pd
 import os
 from datetime import datetime
 import plotly.graph_objs as go
+import numpy as np
 
 DOWNLOAD_DIR = os.path.abspath("datasets")
 EVENTOS_DIR = os.path.abspath("eventos")
-
 
 # === Carrega os dados ===
 def carregar_dados():
@@ -67,9 +67,7 @@ def calcular_comparativo(ativo1, ativo2, pu_atual, pu_novo, taxa):
     fig2.add_trace(go.Bar(x=dias, y=dif, name="Diferença"))
     fig2.update_layout(title="Diferença de Rentabilidade", yaxis_title="Diferença (%)")
 
-    import numpy as np
-
-    # Conversão segura para tipos nativos do Python
+    # === Conversão segura para tipos serializáveis ===
     def safe_convert(obj):
         if isinstance(obj, np.ndarray):
             return obj.tolist()

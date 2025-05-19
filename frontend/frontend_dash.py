@@ -67,6 +67,8 @@ def comparar_ativos(n_clicks, ativo1, ativo2, pu_atual, pu_novo, taxa):
             "taxa_operacao": taxa
         })
         resultado = response.json()
+        print("[DEBUG] Resposta da API:", resultado)  # <--- ADICIONE ISSO
+
 
         tabela = dash_table.DataTable(
             columns=[{"name": i, "id": i} for i in resultado["tabela"]["columns"]],
@@ -85,4 +87,5 @@ def comparar_ativos(n_clicks, ativo1, ativo2, pu_atual, pu_novo, taxa):
         return html.Div(f"Erro ao buscar dados: {e}"), go.Figure(), go.Figure()
 
 if __name__ == '__main__':
-    app.run_server(debug=True, host="0.0.0.0", port=int(os.environ.get("PORT", 8050)))
+    app.run(debug=True, host="0.0.0.0", port=int(os.environ.get("PORT", 8050)))
+
