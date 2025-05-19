@@ -18,6 +18,9 @@ def renderizar():
         )
         return jsonify(resultado)
     except Exception as e:
+        import traceback
+        print("[ERRO] Erro ao processar request:")
+        traceback.print_exc()
         return jsonify({"erro": str(e)}), 500
 
 if __name__ == "__main__":
