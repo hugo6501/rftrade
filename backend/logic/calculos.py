@@ -67,6 +67,22 @@ def calcular_comparativo(ativo1, ativo2, pu_atual, pu_novo, taxa):
     fig2.add_trace(go.Bar(x=dias, y=dif, name="Diferença"))
     fig2.update_layout(title="Diferença de Rentabilidade", yaxis_title="Diferença (%)")
 
+    import numpy as np
+
+    # Conversão segura para tipos nativos do Python
+    def safe_convert(obj):
+        if isinstance(obj, np.ndarray):
+            return obj.tolist()
+        elif isinstance(obj, (np.float32, np.float64)):
+            return float(obj)
+        elif isinstance(obj, (np.int32, np.int64)):
+            return int(obj)
+        return obj
+
+    for linha in tabela:
+        for k, v in linha.items():
+            linha[k] = safe_convert(v)
+
     return {
         "tabela": {
             "columns": cols,
