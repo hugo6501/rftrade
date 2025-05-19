@@ -20,7 +20,9 @@ def renderizar():
             dados.get("taxa_operacao")
         )
 
-        # Serialização segura para lidar com numpy e objetos complexos
+        if isinstance(resultado, dict) and resultado.get("erro"):
+            return jsonify(resultado), 400
+
         return Response(
             json.dumps(resultado, default=lambda o: o.tolist() if hasattr(o, 'tolist') else o),
             mimetype='application/json'

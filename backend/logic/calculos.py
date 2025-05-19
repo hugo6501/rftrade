@@ -4,7 +4,7 @@ import os
 from datetime import datetime
 import plotly.graph_objs as go
 import numpy as np
-from flask import Response
+import plotly.utils
 import json
 
 DOWNLOAD_DIR = os.path.abspath("datasets")
@@ -20,13 +20,19 @@ def carregar_dados():
 
     return df_unificado, df_curva
 
-
 # === Função principal de comparação ===
 def calcular_comparativo(ativo1, ativo2, pu_atual, pu_novo, taxa):
+    print(f"[DEBUG] Chamando calcular_comparativo para {ativo1} vs {ativo2}")
     df_unificado, df_curva = carregar_dados()
     hoje = datetime.today()
 
     dados = df_unificado[df_unificado['Código'].isin([ativo1, ativo2])]
+    print(f"[DEBUG] Encontrados {len(dados)} registros para os ativos")
+
+    if dados.empty or len(dados['Código'].unique()) < 2:
+        print("[ERRO] Um ou ambos os ativos não foram encontrados na base.")
+        return {"erro": "Ativo(s) não encontrado(s) na base de dados."}
+
     dados_transposto = dados.set_index('Código').T.reset_index()
     dados_transposto.columns.name = None
     dados_transposto = dados_transposto.rename(columns={"index": "Campo"})
@@ -69,7 +75,6 @@ def calcular_comparativo(ativo1, ativo2, pu_atual, pu_novo, taxa):
     fig2.add_trace(go.Bar(x=dias, y=dif, name="Diferença"))
     fig2.update_layout(title="Diferença de Rentabilidade", yaxis_title="Diferença (%)")
 
-    # === Conversão segura para tipos serializáveis ===
     def safe_convert(obj):
         if isinstance(obj, np.ndarray):
             return obj.tolist()
@@ -83,12 +88,11 @@ def calcular_comparativo(ativo1, ativo2, pu_atual, pu_novo, taxa):
         for k, v in linha.items():
             linha[k] = safe_convert(v)
 
-    # Monta o dicionário com os resultados
-    resultado = {
+    return {
         "tabela": {
             "columns": cols,
             "data": tabela
         },
-        "grafico_evolucao": fig1.to_plotly_json(),
-        "grafico_diferenca": fig2.to_plotly_json()
+        "grafico_evolucao": json.loads(json.dumps(fig1, cls=plotly.utils.PlotlyJSONEncoder)),
+        "grafico_diferenca": json.loads(json.dumps(fig2, cls=plotly.utils.PlotlyJSONEncoder))
     }
