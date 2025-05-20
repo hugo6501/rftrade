@@ -19,6 +19,36 @@ def carregar_dados():
     return df, curva
 
 
+def carregar_eventos_csv(codigo_ativo):
+    caminho_arquivo = os.path.join(EVENTOS_DIR, f"{codigo_ativo}.csv")
+    if not os.path.exists(caminho_arquivo):
+        print(f"[!] Arquivo de eventos não encontrado: {caminho_arquivo}")
+        return pd.DataFrame()
+
+    try:
+        df = pd.read_csv(caminho_arquivo, encoding="latin1", sep=None, engine='python')
+        if df.shape[1] < 6:
+            print(f"[!] Arquivo de eventos com colunas insuficientes: {df.shape[1]} colunas")
+            return pd.DataFrame()
+
+        df.columns = [
+            "Data de Evento",
+            "Data de Liquidação",
+            "Tipo de Evento",
+            "Percentual",
+            "Valor Monetário",
+            "Status"
+        ]
+
+        df['Data de Evento'] = pd.to_datetime(df['Data de Evento'], dayfirst=True, errors='coerce')
+        df['Data de Liquidação'] = pd.to_datetime(df['Data de Liquidação'], dayfirst=True, errors='coerce')
+
+        return df
+    except Exception as e:
+        print(f"[!] Erro ao carregar eventos para {codigo_ativo}: {e}")
+        return pd.DataFrame()
+
+
 def calcular_tir_taxa_juros(pu, fluxo, datas):
     def f(taxa):
         return sum([cf / (1 + taxa) ** ((d - datas[0]).days / 252) for cf, d in zip(fluxo, datas)]) - pu
@@ -42,25 +72,20 @@ def calcular_comparativo(ativo1, ativo2, pu_atual, pu_novo, taxa_manual):
 
     transposto = dados.set_index("Código").T.reset_index().rename(columns={"index": "Campo"})
 
-    # Adiciona PU manual
     if pu_atual or pu_novo:
         nova = {"Campo": "PU de Venda / Compra", ativo1: pu_atual or "", ativo2: pu_novo or ""}
         transposto = pd.concat([transposto, pd.DataFrame([nova])], ignore_index=True)
 
-    # Cálculo de TIR aproximado
     resultado = {}
     for ativo, pu in zip([ativo1, ativo2], [pu_atual, pu_novo]):
-        file_eventos = os.path.join(EVENTOS_DIR, f"{ativo}.csv")
-        if not os.path.exists(file_eventos):
+        eventos = carregar_eventos_csv(ativo)
+        if eventos.empty:
             resultado[ativo] = {"tir": np.nan, "datas": [], "fluxos": []}
             continue
 
-        eventos = pd.read_csv(file_eventos)
-        eventos["Data"] = pd.to_datetime(eventos["Data"])
-        eventos = eventos[eventos["Data"] >= pd.Timestamp(hoje)]
-
-        fluxos = eventos["Valor"].values
-        datas = eventos["Data"].dt.date.values
+        eventos = eventos[eventos["Data de Evento"] >= pd.Timestamp(hoje)]
+        fluxos = eventos["Valor Monetário"].values
+        datas = eventos["Data de Evento"].dt.date.values
 
         if len(fluxos) == 0:
             resultado[ativo] = {"tir": np.nan, "datas": [], "fluxos": []}
@@ -76,7 +101,6 @@ def calcular_comparativo(ativo1, ativo2, pu_atual, pu_novo, taxa_manual):
     }
     transposto = pd.concat([transposto, pd.DataFrame([linha_tir])], ignore_index=True)
 
-    # Monta curva de rentabilidade simulada
     dias = pd.date_range(hoje, hoje + timedelta(days=252))
     evolucao = pd.DataFrame({"Data": dias})
     menor_vencimento = min(
@@ -103,7 +127,7 @@ def calcular_comparativo(ativo1, ativo2, pu_atual, pu_novo, taxa_manual):
                 x=[d],
                 y=[0],
                 mode="markers",
-                marker=dict(symbol="diamond", size=8),
+                marker=dict(symbol="diamond" if v > 0 else "x", size=8),
                 name=f"Cupom {ativo}" if v > 0 else f"Amort. {ativo}"
             ))
     fig1.update_layout(title="Evolução da Rentabilidade", yaxis_title="Rentabilidade (%)")
