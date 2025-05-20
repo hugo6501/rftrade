@@ -1,6 +1,8 @@
 # backend/app.py
 from flask import Flask, request, jsonify, Response
 from logic.calculos import calcular_comparativo
+from logic.calculos import listar_codigos_ativos
+
 import os
 import json
 
@@ -8,7 +10,13 @@ app = Flask(__name__)
 
 @app.route("/listar_ativos")
 def listar_ativos():
-    return jsonify(listar_codigos_ativos())
+    try:
+        ativos = listar_codigos_ativos()
+        return jsonify(ativos)
+    except Exception as e:
+        print("[ERRO] Falha ao listar ativos:", e)
+        return jsonify([])
+
 
 @app.route("/renderizar", methods=["POST"])
 def renderizar():
