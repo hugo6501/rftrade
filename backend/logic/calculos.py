@@ -19,6 +19,17 @@ def carregar_dados():
     return df, curva
 
 
+def listar_codigos_ativos():
+    try:
+        df, _ = carregar_dados()
+        return sorted(df['Código'].unique().tolist())
+    except Exception as e:
+        print(f"[ERRO] Não foi possível listar os códigos dos ativos: {e}")
+        return []
+
+
+# Resto do código segue abaixo...
+
 def carregar_eventos_csv(codigo_ativo):
     caminho_arquivo = os.path.join(EVENTOS_DIR, f"{codigo_ativo}.csv")
     if not os.path.exists(caminho_arquivo):

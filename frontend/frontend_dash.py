@@ -7,6 +7,9 @@ from dash import dcc, html, dash_table
 from dash.dependencies import Input, Output, State
 import plotly.graph_objs as go
 import requests
+from logic.calculos import listar_codigos_ativos
+
+ativos_disponiveis = listar_codigos_ativos()
 
 # === Inicializa o app Dash ===
 app = dash.Dash(__name__)
@@ -18,13 +21,23 @@ app.layout = html.Div([
 
     html.Div([
         html.Label("Código do Ativo Atual:"),
-        dcc.Input(id="ativo-atual", type="text", placeholder="Ex: DBT123456"),
+        dcc.Dropdown(
+            id="ativo-atual",
+            options=[{"label": a, "value": a} for a in ativos_disponiveis],
+            placeholder="Selecione o ativo atual",
+            style={"maxHeight": "100px", "overflowY": "auto"}
+        ),
 
         html.Label("PU de Venda:"),
         dcc.Input(id="pu-atual", type="number", step=0.01, placeholder="PU de Venda"),
 
         html.Label("Código do Novo Ativo:"),
-        dcc.Input(id="novo-ativo", type="text", placeholder="Ex: CRA987654"),
+        dcc.Dropdown(
+            id="novo-ativo",
+            options=[{"label": a, "value": a} for a in ativos_disponiveis],
+            placeholder="Selecione o novo ativo",
+            style={"maxHeight": "100px", "overflowY": "auto"}
+        ),
 
         html.Label("PU de Compra:"),
         dcc.Input(id="pu-novo", type="number", step=0.01, placeholder="PU de Compra"),
