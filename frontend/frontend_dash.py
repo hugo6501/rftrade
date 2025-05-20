@@ -7,13 +7,17 @@ from dash import dcc, html, dash_table
 from dash.dependencies import Input, Output, State
 import plotly.graph_objs as go
 import requests
-from logic.calculos import listar_codigos_ativos
-
-ativos_disponiveis = listar_codigos_ativos()
 
 # === Inicializa o app Dash ===
 app = dash.Dash(__name__)
 app.title = "Comparador de Renda Fixa"
+
+# === Carrega lista de ativos do backend ===
+try:
+    ativos_disponiveis = requests.get("https://rftrade-backend.onrender.com/listar_ativos").json()
+except Exception as e:
+    print("[ERRO] Falha ao carregar ativos:", e)
+    ativos_disponiveis = []
 
 # === Layout Inicial ===
 app.layout = html.Div([

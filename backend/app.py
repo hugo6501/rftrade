@@ -6,6 +6,10 @@ import json
 
 app = Flask(__name__)
 
+@app.route("/listar_ativos")
+def listar_ativos():
+    return jsonify(listar_codigos_ativos())
+
 @app.route("/renderizar", methods=["POST"])
 def renderizar():
     try:
