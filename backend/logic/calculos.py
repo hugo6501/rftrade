@@ -1,97 +1,126 @@
 # backend/logic/calculos.py
 import pandas as pd
-import os
-from datetime import datetime
-import plotly.graph_objs as go
 import numpy as np
-import plotly.utils
+from datetime import datetime, timedelta
+import plotly.graph_objs as go
+import os
 import json
+import plotly.utils
 
-DOWNLOAD_DIR = os.path.abspath("datasets")
+BASE_DIR = os.path.abspath("datasets")
 EVENTOS_DIR = os.path.abspath("eventos")
 
-# === Carrega os dados ===
+
 def carregar_dados():
-    data_unificado = sorted([f for f in os.listdir(DOWNLOAD_DIR) if "ativos_unificados" in f], reverse=True)[0]
-    df_unificado = pd.read_csv(os.path.join(DOWNLOAD_DIR, data_unificado), encoding="utf-8")
+    ativos_file = sorted([f for f in os.listdir(BASE_DIR) if "ativos_unificados" in f], reverse=True)[0]
+    curva_file = sorted([f for f in os.listdir(BASE_DIR) if "curva_zero" in f], reverse=True)[0]
+    df = pd.read_csv(os.path.join(BASE_DIR, ativos_file), encoding="utf-8")
+    curva = pd.read_csv(os.path.join(BASE_DIR, curva_file), encoding="utf-8")
+    return df, curva
 
-    curva_path = sorted([f for f in os.listdir(DOWNLOAD_DIR) if "curva_zero" in f], reverse=True)[0]
-    df_curva = pd.read_csv(os.path.join(DOWNLOAD_DIR, curva_path), encoding="utf-8")
 
-    return df_unificado, df_curva
+def calcular_tir_taxa_juros(pu, fluxo, datas):
+    def f(taxa):
+        return sum([cf / (1 + taxa) ** ((d - datas[0]).days / 252) for cf, d in zip(fluxo, datas)]) - pu
 
-# === Função principal de comparação ===
-def calcular_comparativo(ativo1, ativo2, pu_atual, pu_novo, taxa):
+    try:
+        from scipy.optimize import brentq
+        return brentq(f, -0.5, 1.0)
+    except:
+        return np.nan
+
+
+def calcular_comparativo(ativo1, ativo2, pu_atual, pu_novo, taxa_manual):
     print(f"[DEBUG] Chamando calcular_comparativo para {ativo1} vs {ativo2}")
-    df_unificado, df_curva = carregar_dados()
-    hoje = datetime.today()
+    df, curva = carregar_dados()
+    hoje = datetime.today().date()
 
-    dados = df_unificado[df_unificado['Código'].isin([ativo1, ativo2])]
+    dados = df[df['Código'].isin([ativo1, ativo2])].copy()
     print(f"[DEBUG] Encontrados {len(dados)} registros para os ativos")
-
     if dados.empty or len(dados['Código'].unique()) < 2:
-        print("[ERRO] Um ou ambos os ativos não foram encontrados na base.")
         return {"erro": "Ativo(s) não encontrado(s) na base de dados."}
 
-    dados_transposto = dados.set_index('Código').T.reset_index()
-    dados_transposto.columns.name = None
-    dados_transposto = dados_transposto.rename(columns={"index": "Campo"})
+    transposto = dados.set_index("Código").T.reset_index().rename(columns={"index": "Campo"})
 
-    colunas_ativas = dados_transposto.columns.tolist()
+    # Adiciona PU manual
+    if pu_atual or pu_novo:
+        nova = {"Campo": "PU de Venda / Compra", ativo1: pu_atual or "", ativo2: pu_novo or ""}
+        transposto = pd.concat([transposto, pd.DataFrame([nova])], ignore_index=True)
 
-    if pu_atual is not None or pu_novo is not None:
-        nova_linha = pd.DataFrame([{col: '' for col in colunas_ativas}])
-        nova_linha.at[0, 'Campo'] = 'PU de Venda / Compra'
-        if pu_atual is not None:
-            nova_linha.at[0, ativo1] = f'{pu_atual:,.2f}'.replace(',', 'X').replace('.', ',').replace('X', '.')
-        if pu_novo is not None:
-            nova_linha.at[0, ativo2] = f'{pu_novo:,.2f}'.replace(',', 'X').replace('.', ',').replace('X', '.')
-        dados_transposto = pd.concat([dados_transposto, nova_linha], ignore_index=True)
+    # Cálculo de TIR aproximado
+    resultado = {}
+    for ativo, pu in zip([ativo1, ativo2], [pu_atual, pu_novo]):
+        file_eventos = os.path.join(EVENTOS_DIR, f"{ativo}.csv")
+        if not os.path.exists(file_eventos):
+            resultado[ativo] = {"tir": np.nan, "datas": [], "fluxos": []}
+            continue
 
-    # === Simples simulação de TIR ===
-    tir_linha = pd.DataFrame([{col: '' for col in colunas_ativas}])
-    tir_linha.at[0, 'Campo'] = 'TIR Esperada'
-    tir1 = 0.12  # 12% a.a.
-    tir2 = 0.135 if taxa is None else float(taxa) / 100
-    tir_linha.at[0, ativo1] = f"{tir1*100:.2f}%".replace('.', ',')
-    tir_linha.at[0, ativo2] = f"{tir2*100:.2f}%".replace('.', ',')
-    dados_transposto = pd.concat([dados_transposto, tir_linha], ignore_index=True)
+        eventos = pd.read_csv(file_eventos)
+        eventos["Data"] = pd.to_datetime(eventos["Data"])
+        eventos = eventos[eventos["Data"] >= pd.Timestamp(hoje)]
 
-    cols = ['Campo', ativo1, ativo2]
-    tabela = dados_transposto[cols].to_dict("records")
+        fluxos = eventos["Valor"].values
+        datas = eventos["Data"].dt.date.values
 
-    # === Simulação dos gráficos ===
-    dias = pd.date_range(hoje, periods=252)
-    rent1 = [(1 + tir1)**(i/252) - 1 for i in range(len(dias))]
-    rent2 = [(1 + tir2)**(i/252) - 1 for i in range(len(dias))]
+        if len(fluxos) == 0:
+            resultado[ativo] = {"tir": np.nan, "datas": [], "fluxos": []}
+            continue
+
+        tir = calcular_tir_taxa_juros(pu, fluxos, datas) if pu else np.nan
+        resultado[ativo] = {"tir": tir, "datas": datas, "fluxos": fluxos}
+
+    linha_tir = {
+        "Campo": "TIRM com eventos",
+        ativo1: f"{resultado[ativo1]['tir']*100:.2f}%" if not np.isnan(resultado[ativo1]['tir']) else "-",
+        ativo2: f"{resultado[ativo2]['tir']*100:.2f}%" if not np.isnan(resultado[ativo2]['tir']) else "-",
+    }
+    transposto = pd.concat([transposto, pd.DataFrame([linha_tir])], ignore_index=True)
+
+    # Monta curva de rentabilidade simulada
+    dias = pd.date_range(hoje, hoje + timedelta(days=252))
+    evolucao = pd.DataFrame({"Data": dias})
+    menor_vencimento = min(
+        [max(resultado[a]["datas"]) for a in resultado if resultado[a]["datas"]],
+        default=dias[-1]
+    )
+
+    for ativo in [ativo1, ativo2]:
+        tir = resultado[ativo]["tir"] if not np.isnan(resultado[ativo]["tir"]) else 0.12
+        rent = [(1 + tir) ** ((d - hoje).days / 252) - 1 for d in dias]
+        evolucao[ativo] = [r*100 for r in rent]
 
     fig1 = go.Figure()
-    fig1.add_trace(go.Scatter(x=dias, y=[r*100 for r in rent1], name=ativo1))
-    fig1.add_trace(go.Scatter(x=dias, y=[r*100 for r in rent2], name=ativo2))
+    for ativo in [ativo1, ativo2]:
+        fig1.add_trace(go.Scatter(
+            x=evolucao["Data"],
+            y=evolucao[ativo],
+            name=ativo,
+            mode="lines",
+            line={"dash": "dot" if menor_vencimento == max(resultado[ativo]["datas"]) else "solid"}
+        ))
+        for d, v in zip(resultado[ativo]["datas"], resultado[ativo]["fluxos"]):
+            fig1.add_trace(go.Scatter(
+                x=[d],
+                y=[0],
+                mode="markers",
+                marker=dict(symbol="diamond", size=8),
+                name=f"Cupom {ativo}" if v > 0 else f"Amort. {ativo}"
+            ))
     fig1.update_layout(title="Evolução da Rentabilidade", yaxis_title="Rentabilidade (%)")
 
     fig2 = go.Figure()
-    dif = [(b - a)*100 for a, b in zip(rent1, rent2)]
-    fig2.add_trace(go.Bar(x=dias, y=dif, name="Diferença"))
+    fig2.add_trace(go.Scatter(
+        x=evolucao["Data"],
+        y=evolucao[ativo2] - evolucao[ativo1],
+        mode="lines",
+        name=f"Diferença {ativo2} - {ativo1}"
+    ))
     fig2.update_layout(title="Diferença de Rentabilidade", yaxis_title="Diferença (%)")
-
-    def safe_convert(obj):
-        if isinstance(obj, np.ndarray):
-            return obj.tolist()
-        elif isinstance(obj, (np.float32, np.float64)):
-            return float(obj)
-        elif isinstance(obj, (np.int32, np.int64)):
-            return int(obj)
-        return obj
-
-    for linha in tabela:
-        for k, v in linha.items():
-            linha[k] = safe_convert(v)
 
     return {
         "tabela": {
-            "columns": cols,
-            "data": tabela
+            "columns": transposto.columns.tolist(),
+            "data": transposto.to_dict("records")
         },
         "grafico_evolucao": json.loads(json.dumps(fig1, cls=plotly.utils.PlotlyJSONEncoder)),
         "grafico_diferenca": json.loads(json.dumps(fig2, cls=plotly.utils.PlotlyJSONEncoder))
