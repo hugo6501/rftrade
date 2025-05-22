@@ -1,4 +1,4 @@
-# frontend_dash.py (Interface Dash corrigida)
+# frontend_dash.py (com dropdown com autocomplete restaurado)
 import os
 import pandas as pd
 from datetime import datetime
@@ -8,28 +8,50 @@ from dash.dependencies import Input, Output, State
 import plotly.graph_objs as go
 import requests
 
+# === Carrega ativos disponíveis ===
+try:
+    arquivos = sorted(
+        [f for f in os.listdir("../backend/datasets") if "ativos_unificados" in f],
+        reverse=True
+    )
+    if not arquivos:
+        raise FileNotFoundError("Nenhum arquivo ativos_unificados encontrado.")
+
+    df_unificado = pd.read_csv(f"../backend/datasets/{arquivos[0]}")
+    print("[DEBUG] Ativos carregados:", len(df_unificado))
+    print(df_unificado.head())
+
+    # Limpa e padroniza a coluna de códigos
+    df_unificado.iloc[:, 0] = df_unificado.iloc[:, 0].astype(str).str.strip()
+    codigos_unicos = df_unificado.iloc[:, 0].dropna().unique()
+
+    opcoes_dropdown = [
+        {"label": codigo, "value": codigo} for codigo in codigos_unicos
+    ]
+    print("[DEBUG] Dropdown pronto com", len(opcoes_dropdown), "opções")
+except Exception as e:
+    print("[ERRO] Falha ao carregar ativos:", e)
+    df_unificado = pd.DataFrame()
+    opcoes_dropdown = []
+
 # === Inicializa o app Dash ===
 app = dash.Dash(__name__)
 app.title = "Comparador de Renda Fixa"
-
-# === Carrega lista de ativos do backend ===
-try:
-    ativos_disponiveis = requests.get("https://rftrade-backend.onrender.com/listar_ativos").json()
-except Exception as e:
-    print("[ERRO] Falha ao carregar ativos:", e)
-    ativos_disponiveis = []
 
 # === Layout Inicial ===
 app.layout = html.Div([
     html.H1("Comparador de Renda Fixa", style={"textAlign": "center"}),
 
     html.Div([
+        html.Div("[ERRO] Nenhum ativo encontrado." if not opcoes_dropdown else "", style={"color": "red"}),
+
         html.Label("Código do Ativo Atual:"),
         dcc.Dropdown(
             id="ativo-atual",
-            options=[{"label": a, "value": a} for a in ativos_disponiveis],
+            options=opcoes_dropdown,
             placeholder="Selecione o ativo atual",
-            style={"maxHeight": "100px", "overflowY": "auto"}
+            searchable=True,
+            style={"maxHeight": "200px", "overflowY": "auto"}
         ),
 
         html.Label("PU de Venda:"),
@@ -38,9 +60,10 @@ app.layout = html.Div([
         html.Label("Código do Novo Ativo:"),
         dcc.Dropdown(
             id="novo-ativo",
-            options=[{"label": a, "value": a} for a in ativos_disponiveis],
+            options=opcoes_dropdown,
             placeholder="Selecione o novo ativo",
-            style={"maxHeight": "100px", "overflowY": "auto"}
+            searchable=True,
+            style={"maxHeight": "200px", "overflowY": "auto"}
         ),
 
         html.Label("PU de Compra:"),
@@ -83,12 +106,7 @@ def comparar_ativos(n_clicks, ativo1, ativo2, pu_atual, pu_novo, taxa):
             "pu_novo": pu_novo,
             "taxa_operacao": taxa
         })
-
         resultado = response.json()
-        print("[DEBUG] Resposta da API:", resultado)
-
-        if not resultado or "tabela" not in resultado:
-            raise ValueError("Resposta inválida da API")
 
         tabela = dash_table.DataTable(
             columns=[{"name": i, "id": i} for i in resultado["tabela"]["columns"]],
@@ -104,7 +122,6 @@ def comparar_ativos(n_clicks, ativo1, ativo2, pu_atual, pu_novo, taxa):
         return tabela, fig1, fig2
 
     except Exception as e:
-        print("[ERRO] Falha ao processar resposta da API:", e)
         return html.Div(f"Erro ao buscar dados: {e}"), go.Figure(), go.Figure()
 
 if __name__ == '__main__':
