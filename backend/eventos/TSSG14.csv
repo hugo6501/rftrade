@@ -1,0 +1,10 @@
+Data do evento,Data de liquidação,Evento,Percentual / Taxa,Valor pago,Status
+20/05/2026,20/05/2026,Amortizacao,"20,0000 %",-,Previsto
+20/05/2026,20/05/2026,Pagamento de juros,"0,6700 %",-,Previsto
+20/05/2027,20/05/2027,Amortizacao,"25,0000 %",-,Previsto
+20/05/2027,20/05/2027,Pagamento de juros,"0,6700 %",-,Previsto
+20/05/2028,22/05/2028,Amortizacao,"33,3333 %",-,Previsto
+20/05/2028,22/05/2028,Pagamento de juros,"0,6700 %",-,Previsto
+20/05/2029,21/05/2029,Pagamento de juros,"0,6700 %",-,Previsto
+20/05/2030,20/05/2030,Vencimento (resgate),"100,0000 %",-,Previsto
+20/05/2030,20/05/2030,Pagamento de juros,"0,6700 %",-,Previsto

@@ -1,0 +1,9 @@
+Data do evento,Data de liquidação,Evento,Percentual / Taxa,Valor pago,Status
+27/03/2027,29/03/2027,Pagamento de juros,"0,7000 %",-,Previsto
+27/09/2027,27/09/2027,Pagamento de juros,"0,7000 %",-,Previsto
+27/03/2028,27/03/2028,Pagamento de juros,"0,7000 %",-,Previsto
+27/09/2028,27/09/2028,Pagamento de juros,"0,7000 %",-,Previsto
+27/03/2029,27/03/2029,Pagamento de juros,"0,7000 %",-,Previsto
+27/09/2029,27/09/2029,Pagamento de juros,"0,7000 %",-,Previsto
+27/03/2030,27/03/2030,Vencimento (resgate),"100,0000 %",-,Previsto
+27/03/2030,27/03/2030,Pagamento de juros,"0,7000 %",-,Previsto
