@@ -1,4 +1,4 @@
-# frontend_dash.py (com dropdown com autocomplete restaurado)
+# frontend_dash.py (com dropdown funcional e autocomplete por busca)
 import os
 import pandas as pd
 from datetime import datetime
@@ -21,17 +21,12 @@ try:
     print("[DEBUG] Ativos carregados:", len(df_unificado))
     print(df_unificado.head())
 
-    # Limpa e padroniza a coluna de códigos
     df_unificado.iloc[:, 0] = df_unificado.iloc[:, 0].astype(str).str.strip()
-    codigos_unicos = df_unificado.iloc[:, 0].dropna().unique()
-
-    opcoes_dropdown = [
-        {"label": codigo, "value": codigo} for codigo in codigos_unicos
-    ]
-    print("[DEBUG] Dropdown pronto com", len(opcoes_dropdown), "opções")
+    codigos_unicos = sorted(df_unificado.iloc[:, 0].dropna().unique())
+    opcoes_dropdown = [{"label": c, "value": c} for c in codigos_unicos]
 except Exception as e:
     print("[ERRO] Falha ao carregar ativos:", e)
-    df_unificado = pd.DataFrame()
+    codigos_unicos = []
     opcoes_dropdown = []
 
 # === Inicializa o app Dash ===
@@ -40,7 +35,7 @@ app.title = "Comparador de Renda Fixa"
 
 # === Layout Inicial ===
 app.layout = html.Div([
-    html.H1("Comparador de Renda Fixa", style={"textAlign": "center"}),
+    html.H1("Comparador de Renda Fixa", style={"textAlign": "center", "marginBottom": "30px"}),
 
     html.Div([
         html.Div("[ERRO] Nenhum ativo encontrado." if not opcoes_dropdown else "", style={"color": "red"}),
@@ -49,37 +44,44 @@ app.layout = html.Div([
         dcc.Dropdown(
             id="ativo-atual",
             options=opcoes_dropdown,
-            placeholder="Selecione o ativo atual",
+            placeholder="Digite ou selecione o ativo atual",
             searchable=True,
-            style={"maxHeight": "200px", "overflowY": "auto"}
+            clearable=True,
+            style={"width": "100%"}
         ),
 
         html.Label("PU de Venda:"),
-        dcc.Input(id="pu-atual", type="number", step=0.01, placeholder="PU de Venda"),
+        dcc.Input(id="pu-atual", type="number", step=0.01, placeholder="PU de Venda",
+                  style={"padding": "8px", "width": "100%"}),
 
         html.Label("Código do Novo Ativo:"),
         dcc.Dropdown(
             id="novo-ativo",
             options=opcoes_dropdown,
-            placeholder="Selecione o novo ativo",
+            placeholder="Digite ou selecione o novo ativo",
             searchable=True,
-            style={"maxHeight": "200px", "overflowY": "auto"}
+            clearable=True,
+            style={"width": "100%"}
         ),
 
         html.Label("PU de Compra:"),
-        dcc.Input(id="pu-novo", type="number", step=0.01, placeholder="PU de Compra"),
+        dcc.Input(id="pu-novo", type="number", step=0.01, placeholder="PU de Compra",
+                  style={"padding": "8px", "width": "100%"}),
 
         html.Label("Taxa da Operação (%):"),
-        dcc.Input(id="taxa-operacao", type="number", step=0.01, placeholder="Taxa %"),
+        dcc.Input(id="taxa-operacao", type="number", step=0.01, placeholder="Taxa %",
+                  style={"padding": "8px", "width": "100%"}),
 
-        html.Button("Comparar", id="btn-comparar", n_clicks=0, style={"marginTop": "15px"})
-    ], style={"width": "40%", "margin": "auto"}),
+        html.Button("Comparar", id="btn-comparar", n_clicks=0,
+                    style={"marginTop": "20px", "padding": "10px", "fontWeight": "bold", "fontSize": "16px", "backgroundColor": "#1E90FF", "color": "white", "border": "none", "borderRadius": "5px"})
 
-    html.Div(id="tabela-comparativa", style={"padding": "30px"}),
+    ], style={"width": "100%", "maxWidth": "500px", "margin": "auto", "display": "flex", "flexDirection": "column", "gap": "15px"}),
+
+    html.Div(id="tabela-comparativa", style={"padding": "30px", "maxWidth": "90%", "margin": "auto"}),
     html.Div([
         dcc.Graph(id="grafico-evolucao"),
         dcc.Graph(id="grafico-diferenca")
-    ], style={"padding": "30px"})
+    ], style={"padding": "30px", "maxWidth": "90%", "margin": "auto"})
 ])
 
 # === Callback ===

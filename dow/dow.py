@@ -15,8 +15,8 @@ from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
 
 # Diretório padrão
-DOWNLOAD_DIR = os.path.abspath("../backend/datasets")
-EVENTOS_DIR = os.path.abspath("../backend/eventos")
+DOWNLOAD_DIR = os.path.abspath("backend/datasets")
+EVENTOS_DIR = os.path.abspath("backend/eventos")
 
 # === Função auxiliar para criar diretório ===
 def criar_diretorio(path):
@@ -409,21 +409,28 @@ def carregar_dados_unificados():
         lambda x: f'{x:,.6f}'.replace('.', '#').replace(',', '.').replace('#', ',') if pd.notnull(x) else ''
     )
 
+    # Caminho completo para o arquivo do dia
     caminho_unificado = os.path.join(DOWNLOAD_DIR, f"ativos_unificados_{data_util}.csv")
+
+    # Aviso se for sobrescrever
+    if os.path.exists(caminho_unificado):
+        print(f"[INFO] Sobrescrevendo versão existente: {os.path.basename(caminho_unificado)}")
+
+    # Salva o arquivo final
     df_unificado.to_csv(caminho_unificado, index=False)
+    print(f"[✓] Arquivo atualizado salvo: {caminho_unificado}")
 
-    return df_unificado
+    return caminho_unificado
 
-    return pd.DataFrame()
 
-def commit_automatico_git():
+    
+def commit_automatico_git(arquivo):
     try:
         projeto_root = os.path.abspath("..")
-        subprocess.run(["git", "add", "backend/datasets"], cwd=projeto_root)
-        subprocess.run(["git", "add", "backend/eventos"], cwd=projeto_root)
-        subprocess.run(["git", "commit", "-m", "update dados coletados automaticamente"], cwd=projeto_root)
+        subprocess.run(["git", "add", arquivo], cwd=projeto_root)
+        subprocess.run(["git", "commit", "-m", "update ativos_unificados do dia"], cwd=projeto_root)
         subprocess.run(["git", "push"], cwd=projeto_root)
-        print("[✓] Arquivos enviados ao GitHub com sucesso.")
+        print("[✓] Arquivo enviado ao GitHub com sucesso.")
     except Exception as e:
         print(f"[ERRO] Falha ao tentar enviar arquivos ao GitHub: {e}")
 
@@ -444,8 +451,8 @@ if __name__ == '__main__':
                 print(f"[ERRO] Falha ao baixar agenda de {codigo}: {e}")
 
     print("[✓] Todas as bases e eventos foram processados.")
-
-    commit_automatico_git()
+    caminho = carregar_dados_unificados()
+    commit_automatico_git(caminho)
 
     # Carregar a versão mais recente do unificado
     arquivo_unificado = max(glob.glob(os.path.join(DOWNLOAD_DIR, "ativos_unificados_*.csv")), key=os.path.getmtime)
