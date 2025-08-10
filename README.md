@@ -69,3 +69,4 @@ rftrade/
 ## 🙌 Créditos
 - Dados públicos obtidos via [ANBIMA](https://www.anbima.com.br/)
 - Projeto desenvolvido com Python, Dash, Flask, Selenium e Plotly.
+# rftrade
